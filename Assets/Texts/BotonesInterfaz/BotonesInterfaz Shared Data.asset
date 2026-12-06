@@ -10,23 +10,35 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
-  m_Name: saludo Shared Data
+  m_Name: BotonesInterfaz Shared Data
   m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
-  m_TableCollectionName: saludo
-  m_TableCollectionNameGuidString: d3fe26fa63f6748408c33375f6c33803
+  m_TableCollectionName: BotonesInterfaz
+  m_TableCollectionNameGuidString: 7339cad8e4d694e43832916f01b54135
   m_Entries:
-  - m_Id: 102044356608
-    m_Key: _Hola
+  - m_Id: 10646278144
+    m_Key: _Crear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71845367808
+    m_Key: _Rotar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197531881472
+    m_Key: _Mover
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220734771200
+    m_Key: _Eliminar
     m_Metadata:
       m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
-    rid: 8035522495474041048
+    rid: 8035522501206868035
   references:
     version: 2
     RefIds:
-    - rid: 8035522495474041048
+    - rid: 8035522501206868035
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
-        m_CustomEpoch: 1796566244885
+        m_CustomEpoch: 1796590983445

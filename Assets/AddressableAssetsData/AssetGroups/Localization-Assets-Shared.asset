@@ -15,8 +15,8 @@ MonoBehaviour:
   m_GroupName: Localization-Assets-Shared
   m_GUID: 8b801d02df66ba741a0d57800a042f7b
   m_SerializeEntries:
-  - m_GUID: d3fe26fa63f6748408c33375f6c33803
-    m_Address: Assets/Texts/saludo Shared Data.asset
+  - m_GUID: 7339cad8e4d694e43832916f01b54135
+    m_Address: Assets/Texts/BotonesInterfaz/BotonesInterfaz Shared Data.asset
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

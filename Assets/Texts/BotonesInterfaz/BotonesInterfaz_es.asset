@@ -10,16 +10,28 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
-  m_Name: saludo_es
+  m_Name: BotonesInterfaz_es
   m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
   m_LocaleId:
     m_Code: es
-  m_SharedData: {fileID: 11400000, guid: d3fe26fa63f6748408c33375f6c33803, type: 2}
+  m_SharedData: {fileID: 11400000, guid: 7339cad8e4d694e43832916f01b54135, type: 2}
   m_Metadata:
     m_Items: []
   m_TableData:
-  - m_Id: 102044356608
-    m_Localized: Hola
+  - m_Id: 10646278144
+    m_Localized: Crear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71845367808
+    m_Localized: Rotar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197531881472
+    m_Localized: Mover
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220734771200
+    m_Localized: Eliminar
     m_Metadata:
       m_Items: []
   references:

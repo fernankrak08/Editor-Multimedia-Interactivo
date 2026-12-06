@@ -15,8 +15,8 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-Spanish (es)
   m_GUID: 964b66609e721834ba2099cf0684d506
   m_SerializeEntries:
-  - m_GUID: e197c034112289645944102d6be358ed
-    m_Address: saludo_es
+  - m_GUID: a5993a07ff91bae489c09af101517388
+    m_Address: BotonesInterfaz_es
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-es
