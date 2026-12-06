@@ -68,6 +68,7 @@ public class MovimientoCamara : MonoBehaviour
             transform.position += Vector3.up * velocidad;
         }
 
+        if (Input.GetKey(KeyCode.Q))
         {
             transform.position += Vector3.down * velocidad;
         }
