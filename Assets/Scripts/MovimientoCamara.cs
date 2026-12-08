@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class MovimientoCamara : MonoBehaviour
 {
-    float velocidad = 0.01f;
-    float sensibilidad = 2f;
+    [SerializeField] float velocidad = 0.01f;
+    [SerializeField] float sensibilidad = 2f;
 
     float rotacionX = 0f;
     float rotacionY = 0f;

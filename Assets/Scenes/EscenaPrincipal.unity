@@ -4261,7 +4261,7 @@ GameObject:
   - component: {fileID: 300710004}
   - component: {fileID: 300710003}
   m_Layer: 5
-  m_Name: Image (8)
+  m_Name: ImageArenaConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4838,6 +4838,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e80da263522fb2d4a8c71f42f7104ff9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoCamara
+  velocidad: 0.01
+  sensibilidad: 2
 --- !u!1 &333170898
 GameObject:
   m_ObjectHideFlags: 0
@@ -5645,7 +5647,7 @@ GameObject:
   - component: {fileID: 391070833}
   - component: {fileID: 391070832}
   m_Layer: 5
-  m_Name: Image (32)
+  m_Name: ImageAlfombra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6716,7 +6718,7 @@ GameObject:
   - component: {fileID: 491716225}
   - component: {fileID: 491716224}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArenaA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7418,7 +7420,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1130140769}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.17363344
+  m_Size: 0.17363346
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -8109,7 +8111,7 @@ GameObject:
   - component: {fileID: 605044047}
   - component: {fileID: 605044046}
   m_Layer: 5
-  m_Name: Image (16)
+  m_Name: ImageArenaA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8265,7 +8267,7 @@ GameObject:
   - component: {fileID: 617802421}
   - component: {fileID: 617802420}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArmarioPuertaDerecha
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8302,7 +8304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 6c6125e4c06956a47bbef40ebfeff76e, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1832658888}
 --- !u!114 &617802421
@@ -10222,7 +10224,7 @@ GameObject:
   - component: {fileID: 764877753}
   - component: {fileID: 764877752}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArenaConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10259,7 +10261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: b4777816e19aefd42a2981c73f761b86, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1624083698}
 --- !u!114 &764877753
@@ -10368,7 +10370,7 @@ GameObject:
   - component: {fileID: 771302873}
   - component: {fileID: 771302872}
   m_Layer: 5
-  m_Name: Image
+  m_Name: ImageAgua
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10741,7 +10743,7 @@ GameObject:
   - component: {fileID: 793429837}
   - component: {fileID: 793429836}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextAgua
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11497,7 +11499,7 @@ GameObject:
   - component: {fileID: 845274894}
   - component: {fileID: 845274893}
   m_Layer: 5
-  m_Name: Image (35)
+  m_Name: ImageArmarioPuertaDerecha
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13010,7 +13012,7 @@ GameObject:
   - component: {fileID: 943859640}
   - component: {fileID: 943859639}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonAlfombra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13047,7 +13049,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: bab67f5c46071d249ae005084c4fee61, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1377148553}
 --- !u!114 &943859640
@@ -13158,7 +13160,7 @@ GameObject:
   - component: {fileID: 944963080}
   - component: {fileID: 944963079}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArenaA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13195,7 +13197,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 9a3e9aad3b3713446998e84e8ec696ed, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 491716224}
 --- !u!114 &944963080
@@ -13584,7 +13586,7 @@ GameObject:
   - component: {fileID: 959170904}
   - component: {fileID: 959170903}
   m_Layer: 5
-  m_Name: Image (34)
+  m_Name: ImageArenaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14605,7 +14607,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &999081809
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16749,7 +16751,7 @@ GameObject:
   - component: {fileID: 1169233110}
   - component: {fileID: 1169233109}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArenaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16963,7 +16965,7 @@ GameObject:
   - component: {fileID: 1177480440}
   - component: {fileID: 1177480439}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArmario
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17541,7 +17543,7 @@ GameObject:
   - component: {fileID: 1252061668}
   - component: {fileID: 1252061667}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArmario
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17578,7 +17580,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: bf42d71888793d64291dcffc618d12cf, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1177480439}
 --- !u!114 &1252061668
@@ -19063,7 +19065,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1314582118
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19609,7 +19611,7 @@ GameObject:
   - component: {fileID: 1377148554}
   - component: {fileID: 1377148553}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextAlfombra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23007,7 +23009,7 @@ GameObject:
   - component: {fileID: 1624083699}
   - component: {fileID: 1624083698}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArenaConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23146,7 +23148,7 @@ GameObject:
   - component: {fileID: 1630622195}
   - component: {fileID: 1630622194}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonAgua
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23183,7 +23185,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 1f6901803c265de46860a629c8e52253, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 793429836}
 --- !u!114 &1630622195
@@ -26152,7 +26154,7 @@ GameObject:
   - component: {fileID: 1832658889}
   - component: {fileID: 1832658888}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArmarioPuertaDerecha
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26640,7 +26642,7 @@ GameObject:
   - component: {fileID: 1871916048}
   - component: {fileID: 1871916047}
   m_Layer: 5
-  m_Name: Image (33)
+  m_Name: ImageArenaB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27811,7 +27813,7 @@ GameObject:
   - component: {fileID: 1959330263}
   - component: {fileID: 1959330262}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArenaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27848,7 +27850,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 6b83c77c20b7f904eaf9a2029a1da3aa, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1169233109}
 --- !u!114 &1959330263
@@ -28595,7 +28597,7 @@ GameObject:
   - component: {fileID: 1995074171}
   - component: {fileID: 1995074170}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArenaB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29126,7 +29128,7 @@ GameObject:
   - component: {fileID: 2031359360}
   - component: {fileID: 2031359359}
   m_Layer: 5
-  m_Name: Image (17)
+  m_Name: ImageArmario
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29476,7 +29478,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &2045496331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29574,7 +29576,7 @@ GameObject:
   - component: {fileID: 2051854940}
   - component: {fileID: 2051854939}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArenaB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29611,7 +29613,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: c272a082edb2e1949ae3095724d7e4bb, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1995074170}
 --- !u!114 &2051854940
@@ -30206,7 +30208,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &2121528390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30463,7 +30465,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &2142669022
 MonoBehaviour:
   m_ObjectHideFlags: 0

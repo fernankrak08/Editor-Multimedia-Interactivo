@@ -12,17 +12,30 @@ public class BlockManager : MonoBehaviour
 
     DatosBloques bloqueSeleccionado;
     GameObject bloqueActual;
-    private void Start()
+
+    void Start()
     {
         imagenNoDinero.gameObject.SetActive(false);
     }
+
     void Update()
     {
-        imagenNoDinero.gameObject.SetActive(false);
+
         textoMonedas.text = monedas.ToString();
 
         if (bloqueSeleccionado != null)
         {
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                Destroy(bloqueActual);
+
+                bloqueSeleccionado = null;
+                bloqueActual = null;
+
+                panelBloques.SetActive(true);
+                imagenNoDinero.gameObject.SetActive(false);
+            }
+
             Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
             RaycastHit hit;
 
@@ -30,7 +43,7 @@ public class BlockManager : MonoBehaviour
             {
                 bloqueActual.transform.position = hit.point;
 
-                if (Input.GetMouseButtonUp(0))
+                if (Input.GetMouseButtonDown(0))
                 {
                     if (monedas >= bloqueSeleccionado.precio)
                     {
