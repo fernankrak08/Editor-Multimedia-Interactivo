@@ -3,7 +3,12 @@ guid: 18d9ae2a97e4d13499106ae0dc4282de
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cama_roja
+    second: {fileID: 2100000, guid: 5af33b413e0fff84983482ff453cd5cf, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

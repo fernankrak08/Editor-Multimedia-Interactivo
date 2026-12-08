@@ -3,7 +3,12 @@ guid: 0a5343d063c634b43a1e51fa458fa422
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ventana_marco
+    second: {fileID: 2100000, guid: 5af33b413e0fff84983482ff453cd5cf, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

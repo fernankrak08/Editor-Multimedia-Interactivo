@@ -3,7 +3,12 @@ guid: 10da8e4f638e98d4f83bf1f5ecc7e483
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: piedra_con_diamante
+    second: {fileID: 2100000, guid: 5af33b413e0fff84983482ff453cd5cf, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

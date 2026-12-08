@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2803c237a9766e745ae8b5795424dc8c, type: 3}
+  m_Name: VentanaGrande
+  m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
+  nombre: VentanaGrande
+  prefab: {fileID: 919132149155446097, guid: 0a5343d063c634b43a1e51fa458fa422, type: 3}
+  precio: 65
+  imagen: {fileID: -3234792450428401059, guid: 9294f2d5ed060b247a2be1d9a47bb595, type: 3}

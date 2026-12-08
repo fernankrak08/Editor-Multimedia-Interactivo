@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2803c237a9766e745ae8b5795424dc8c, type: 3}
+  m_Name: BloqueColorAmarillo
+  m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
+  nombre: "\tBloqueColorAmarillo"
+  prefab: {fileID: 919132149155446097, guid: 861db899e2c0dc94a87bba830a6b8fb4, type: 3}
+  precio: 20
+  imagen: {fileID: 5435962486080468410, guid: aeaab116819c1d14b96f99981c0feca6, type: 3}
