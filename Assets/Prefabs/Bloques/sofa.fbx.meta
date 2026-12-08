@@ -3,12 +3,7 @@ guid: 266fbabe4152b5047a05458a21a291a4
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: mobiliario
-    second: {fileID: 2100000, guid: 5af33b413e0fff84983482ff453cd5cf, type: 2}
+  externalObjects: {}
   materials:
     materialImportMode: 2
     materialName: 0
