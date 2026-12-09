@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using TMPro;
 
@@ -12,6 +11,7 @@ public class BlockManager : MonoBehaviour
 
     DatosBloques bloqueSeleccionado;
     GameObject bloqueActual;
+    BoxCollider colliderBloque;
 
     void Start()
     {
@@ -20,7 +20,6 @@ public class BlockManager : MonoBehaviour
 
     void Update()
     {
-
         textoMonedas.text = monedas.ToString();
 
         if (bloqueSeleccionado != null)
@@ -31,17 +30,34 @@ public class BlockManager : MonoBehaviour
 
                 bloqueSeleccionado = null;
                 bloqueActual = null;
+                colliderBloque = null;
 
                 panelBloques.SetActive(true);
                 imagenNoDinero.gameObject.SetActive(false);
+
+                return;
             }
 
             Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
             RaycastHit hit;
 
+            float tamañoX = colliderBloque.bounds.extents.x;
+            float tamañoY = colliderBloque.bounds.extents.y;
+            float tamañoZ = colliderBloque.bounds.extents.z;
+
+            bloqueActual.SetActive(false);
+
             if (Physics.Raycast(ray, out hit))
             {
-                bloqueActual.transform.position = hit.point;
+                Vector3 distancia = new Vector3(
+                    Mathf.Abs(hit.normal.x) * tamañoX,
+                    Mathf.Abs(hit.normal.y) * tamañoY,
+                    Mathf.Abs(hit.normal.z) * tamañoZ
+                );
+
+                bloqueActual.transform.position = hit.point + Vector3.Scale(hit.normal, distancia);
+
+                bloqueActual.SetActive(true);
 
                 if (Input.GetMouseButtonDown(0))
                 {
@@ -51,6 +67,7 @@ public class BlockManager : MonoBehaviour
 
                         bloqueSeleccionado = null;
                         bloqueActual = null;
+                        colliderBloque = null;
 
                         panelBloques.SetActive(true);
                         imagenNoDinero.gameObject.SetActive(false);
@@ -61,6 +78,10 @@ public class BlockManager : MonoBehaviour
                     }
                 }
             }
+            else
+            {
+                bloqueActual.SetActive(true);
+            }
         }
     }
 
@@ -69,6 +90,8 @@ public class BlockManager : MonoBehaviour
         bloqueSeleccionado = datos;
 
         bloqueActual = Instantiate(datos.prefab);
+
+        colliderBloque = bloqueActual.GetComponent<BoxCollider>();
 
         panelBloques.SetActive(false);
         imagenNoDinero.gameObject.SetActive(false);
