@@ -8,6 +8,7 @@ public class EditorManager : MonoBehaviour
     [SerializeField] GameObject CanvasMover;
     [SerializeField] GameObject CanvasRotar;
     [SerializeField] GameObject CanvasEliminar;
+    [SerializeField] DestruccionManager destruccionManager;
 
     IEstadoEditor estadoActual;
 
@@ -57,7 +58,7 @@ public class EditorManager : MonoBehaviour
 
     public void BotonEliminar()
     {
-        CambiarEstado(new EstadoEliminar(CanvasInterfaz, CanvasEliminar));
+        CambiarEstado(new EstadoEliminar(CanvasInterfaz, CanvasEliminar, destruccionManager));
     }
 
     public void VolverInterfaz()

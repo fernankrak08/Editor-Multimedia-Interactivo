@@ -7420,7 +7420,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1130140769}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.17363344
+  m_Size: 0.17363343
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -7497,6 +7497,7 @@ MonoBehaviour:
   CanvasMover: {fileID: 2045496330}
   CanvasRotar: {fileID: 999081808}
   CanvasEliminar: {fileID: 1314582117}
+  destruccionManager: {fileID: 1241369270}
 --- !u!4 &567181465
 Transform:
   m_ObjectHideFlags: 0
@@ -17416,6 +17417,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1239966144}
   m_CullTransparentMesh: 1
+--- !u!1 &1241369269
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1241369271}
+  - component: {fileID: 1241369270}
+  m_Layer: 0
+  m_Name: DestruccionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1241369270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241369269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7840d878f47267941ad1d5a175c9c0e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestruccionManager
+--- !u!4 &1241369271
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241369269}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.58207, y: 0, z: 2.97115}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1252061665
 GameObject:
   m_ObjectHideFlags: 0
@@ -30558,6 +30603,7 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 567181465}
   - {fileID: 2286202}
+  - {fileID: 1241369271}
   - {fileID: 1768751235}
   - {fileID: 2121528393}
   - {fileID: 1010225642}

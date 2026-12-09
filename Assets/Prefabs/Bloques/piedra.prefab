@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: piedra
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9c33e2564fc45e54ba0aa6e143596689, type: 3}
+      propertyPath: m_TagString
+      value: Deletable
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

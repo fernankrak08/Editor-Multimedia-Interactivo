@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: silla
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 87cf8c55526d94f459d2887578d794f3, type: 3}
+      propertyPath: m_TagString
+      value: Deletable
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
