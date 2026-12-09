@@ -22,6 +22,7 @@ public class EstadoMover : IEstadoEditor
 
     public void Ejecutar(EditorManager editor)
     {
+
     }
 
     public void Salir(EditorManager editor)

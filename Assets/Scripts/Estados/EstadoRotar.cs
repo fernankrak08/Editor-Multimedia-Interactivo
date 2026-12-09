@@ -1,21 +1,23 @@
-
 using UnityEngine;
 
 public class EstadoRotar : IEstadoEditor
 {
-    GameObject CanvasInterfaz;
-    GameObject CanvasRotar;
+    GameObject interfaz;
+    GameObject canvas;
+    RotarManager rotarManager;
 
-    public EstadoRotar(GameObject interfaz, GameObject canvas)
+    public EstadoRotar(GameObject interfaz, GameObject canvas, RotarManager rotarManager)
     {
-        CanvasInterfaz = interfaz;
-        CanvasRotar = canvas;
+        this.interfaz = interfaz;
+        this.canvas = canvas;
+        this.rotarManager = rotarManager;
     }
 
     public void Entrar(EditorManager editor)
     {
-        CanvasInterfaz.SetActive(false);
-        CanvasRotar.SetActive(true);
+        interfaz.SetActive(false);
+        canvas.SetActive(true);
+        rotarManager.enabled = true;
     }
 
     public void Ejecutar(EditorManager editor)
@@ -25,8 +27,8 @@ public class EstadoRotar : IEstadoEditor
 
     public void Salir(EditorManager editor)
     {
-        CanvasRotar.SetActive(false);
-        CanvasInterfaz.SetActive(true);
+        interfaz.SetActive(true);
+        canvas.SetActive(false);
+        rotarManager.enabled = false;
     }
 }
-

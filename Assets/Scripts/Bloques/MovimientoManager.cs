@@ -4,6 +4,9 @@ public class MovimientoManager : MonoBehaviour
 {
     [SerializeField] EditorManager editor;
 
+    [SerializeField] float alturaCaida = 1.5f;
+    [SerializeField] float duracionCaida = 0.5f;
+
     GameObject objetoSeleccionado;
     BoxCollider colliderObjeto;
 
@@ -31,6 +34,12 @@ public class MovimientoManager : MonoBehaviour
             }
             else
             {
+                Vector3 posicionFinal = objetoSeleccionado.transform.position;
+
+                objetoSeleccionado.transform.position = posicionFinal + Vector3.up * alturaCaida;
+
+                LeanTween.move(objetoSeleccionado, posicionFinal, duracionCaida).setEase(LeanTweenType.easeOutCubic);
+
                 objetoSeleccionado = null;
                 colliderObjeto = null;
             }
@@ -50,8 +59,7 @@ public class MovimientoManager : MonoBehaviour
                     Mathf.Abs(hit.normal.z) * tamaño.z
                 );
 
-                objetoSeleccionado.transform.position =
-                    hit.point + Vector3.Scale(hit.normal, distancia);
+                objetoSeleccionado.transform.position = hit.point + Vector3.Scale(hit.normal, distancia);
             }
 
             objetoSeleccionado.SetActive(true);

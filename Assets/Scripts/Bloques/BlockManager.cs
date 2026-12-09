@@ -7,6 +7,9 @@ public class BlockManager : MonoBehaviour
     [SerializeField] TMP_Text textoMonedas;
     [SerializeField] UnityEngine.UI.Image imagenNoDinero;
 
+    [SerializeField] float alturaCaida = 1.5f;
+    [SerializeField] float duracionCaida = 0.5f;
+
     public int monedas = 1000;
 
     DatosBloques bloqueSeleccionado;
@@ -64,6 +67,12 @@ public class BlockManager : MonoBehaviour
                     if (monedas >= bloqueSeleccionado.precio)
                     {
                         monedas -= bloqueSeleccionado.precio;
+
+                        Vector3 posicionFinal = bloqueActual.transform.position;
+
+                        bloqueActual.transform.position = posicionFinal + Vector3.up * alturaCaida;
+
+                        LeanTween.move(bloqueActual, posicionFinal, duracionCaida).setEase(LeanTweenType.easeOutCubic);
 
                         bloqueSeleccionado = null;
                         bloqueActual = null;

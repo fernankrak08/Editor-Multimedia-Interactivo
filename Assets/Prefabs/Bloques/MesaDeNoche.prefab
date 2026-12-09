@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 5528dba573c422844b5ea53d90209d4c, type: 3}
       propertyPath: m_TagString
-      value: Deletable
+      value: Bloques
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

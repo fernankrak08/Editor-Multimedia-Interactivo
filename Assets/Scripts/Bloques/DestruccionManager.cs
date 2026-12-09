@@ -4,6 +4,8 @@ public class DestruccionManager : MonoBehaviour
 {
     [SerializeField] BlockManager blockManager;
     [SerializeField] GameObject panelConfirmacion;
+    [SerializeField] float alturaSubida = 8f;
+    [SerializeField] float duracionSubida = 0.25f;
 
     GuardarPrecio objetoSeleccionado;
 
@@ -43,8 +45,15 @@ public class DestruccionManager : MonoBehaviour
     {
         if (objetoSeleccionado != null)
         {
+            GameObject bloque = objetoSeleccionado.gameObject;
+
             blockManager.monedas += objetoSeleccionado.precio;
-            Destroy(objetoSeleccionado.gameObject);
+
+            LeanTween.moveY( bloque, bloque.transform.position.y + alturaSubida, duracionSubida).setEase(LeanTweenType.easeInCubic).setOnComplete(() =>
+            {
+                Destroy(bloque);
+            });
+
             objetoSeleccionado = null;
             panelConfirmacion.SetActive(false);
         }

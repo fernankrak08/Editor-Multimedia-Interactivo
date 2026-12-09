@@ -299,6 +299,8 @@ MonoBehaviour:
   panelBloques: {fileID: 1010225638}
   textoMonedas: {fileID: 1732863026}
   imagenNoDinero: {fileID: 1272017339}
+  alturaCaida: 3
+  duracionCaida: 0.5
   monedas: 10000
 --- !u!4 &2286202
 Transform:
@@ -3568,6 +3570,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoManager
   editor: {fileID: 567181464}
+  alturaCaida: 3
+  duracionCaida: 0.5
 --- !u!4 &241112187
 Transform:
   m_ObjectHideFlags: 0
@@ -3814,6 +3818,54 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 254848998}
   m_CullTransparentMesh: 1
+--- !u!1 &261882561
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 261882563}
+  - component: {fileID: 261882562}
+  m_Layer: 0
+  m_Name: RotarManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &261882562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261882561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b76ffc7eef9a55f429bf7039d92783c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotarManager
+  editor: {fileID: 567181464}
+  movimientoParaGirar: 2
+  alturaCaida: 3
+  duracionCaida: 0.5
+--- !u!4 &261882563
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261882561}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.58207, y: 0, z: 2.97115}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &265162075
 GameObject:
   m_ObjectHideFlags: 0
@@ -7721,6 +7773,7 @@ MonoBehaviour:
   CanvasRotar: {fileID: 999081808}
   CanvasEliminar: {fileID: 1314582117}
   movimientoManager: {fileID: 241112186}
+  rotarManager: {fileID: 261882562}
   destruccionManager: {fileID: 1241369270}
 --- !u!4 &567181465
 Transform:
@@ -22317,7 +22370,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
+  m_fontSize: 30.75
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -31175,7 +31228,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 31.7
+  m_fontSize: 44.75
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -31893,6 +31946,7 @@ SceneRoots:
   - {fileID: 567181465}
   - {fileID: 2286202}
   - {fileID: 241112187}
+  - {fileID: 261882563}
   - {fileID: 1241369271}
   - {fileID: 1801480044}
   - {fileID: 1768751235}
