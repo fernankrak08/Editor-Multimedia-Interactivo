@@ -1,31 +1,33 @@
-
 using UnityEngine;
 
 public class EstadoMover : IEstadoEditor
 {
-    GameObject CanvasInterfaz;
-    GameObject CanvasMover;
+    GameObject interfaz;
+    GameObject canvas;
+    MovimientoManager movimientoManager;
 
-    public EstadoMover(GameObject interfaz, GameObject canvas)
+    public EstadoMover(GameObject interfaz, GameObject canvas, MovimientoManager movimientoManager)
     {
-        CanvasInterfaz = interfaz;
-        CanvasMover = canvas;
+        this.interfaz = interfaz;
+        this.canvas = canvas;
+        this.movimientoManager = movimientoManager;
     }
 
     public void Entrar(EditorManager editor)
     {
-        CanvasInterfaz.SetActive(false);
-        CanvasMover.SetActive(true);
+        interfaz.SetActive(false);
+        canvas.SetActive(true);
+        movimientoManager.enabled = true;
     }
 
     public void Ejecutar(EditorManager editor)
     {
-
     }
 
     public void Salir(EditorManager editor)
     {
-        CanvasMover.SetActive(false);
-        CanvasInterfaz.SetActive(true);
+        interfaz.SetActive(true);
+        canvas.SetActive(false);
+        movimientoManager.enabled = false;
     }
 }

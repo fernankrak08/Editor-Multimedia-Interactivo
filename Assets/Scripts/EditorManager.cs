@@ -8,6 +8,7 @@ public class EditorManager : MonoBehaviour
     [SerializeField] GameObject CanvasMover;
     [SerializeField] GameObject CanvasRotar;
     [SerializeField] GameObject CanvasEliminar;
+    [SerializeField] MovimientoManager movimientoManager;
     [SerializeField] DestruccionManager destruccionManager;
 
     IEstadoEditor estadoActual;
@@ -19,6 +20,7 @@ public class EditorManager : MonoBehaviour
         CanvasMover.SetActive(false);
         CanvasRotar.SetActive(false);
         CanvasEliminar.SetActive(false);
+        movimientoManager.enabled = false;
         destruccionManager.enabled = false;
     }
 
@@ -27,6 +29,11 @@ public class EditorManager : MonoBehaviour
         if (estadoActual != null)
         {
             estadoActual.Ejecutar(this);
+        }
+
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            VolverInterfaz();
         }
     }
 
@@ -49,7 +56,7 @@ public class EditorManager : MonoBehaviour
 
     public void BotonMover()
     {
-        CambiarEstado(new EstadoMover(CanvasInterfaz, CanvasMover));
+        CambiarEstado(new EstadoMover(CanvasInterfaz, CanvasMover, movimientoManager));
     }
 
     public void BotonRotar()
@@ -70,4 +77,5 @@ public class EditorManager : MonoBehaviour
             estadoActual = null;
         }
     }
+
 }

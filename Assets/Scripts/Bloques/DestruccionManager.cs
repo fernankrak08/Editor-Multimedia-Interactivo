@@ -26,7 +26,7 @@ public class DestruccionManager : MonoBehaviour
 
             if (Physics.Raycast(rayo, out hit))
             {
-                if (hit.collider.gameObject.CompareTag("Deletable"))
+                if (hit.collider.gameObject.CompareTag("Bloques"))
                 {
                     objetoSeleccionado = hit.collider.GetComponentInParent<GuardarPrecio>();
 
