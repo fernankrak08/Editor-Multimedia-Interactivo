@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: FloresRojas
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: FloresRojas
-  prefab: {fileID: 919132149155446097, guid: 911d522b99da0b14d9b15881c470a636, type: 3}
+  prefab: {fileID: 6001934112007502437, guid: 66da2512db19c3547b3c1cb0a7c1f53e, type: 3}
   precio: 15
   imagen: {fileID: -5468584717632370378, guid: bad2254198339f64cad45bc897b95224, type: 3}

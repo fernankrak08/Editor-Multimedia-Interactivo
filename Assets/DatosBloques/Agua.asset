@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Agua
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Agua
-  prefab: {fileID: 919132149155446097, guid: 0f3a65074b81b554aac0a0971f81c9db, type: 3}
+  prefab: {fileID: 520299129416712819, guid: 8a2b280f76d539847898f6ff652f51c1, type: 3}
   precio: 5
   imagen: {fileID: -7271534067839290881, guid: 44f8c979a04b40a43888104b2f3319e2, type: 3}

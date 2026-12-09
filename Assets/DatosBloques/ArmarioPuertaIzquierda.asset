@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: ArmarioPuertaIzquierda
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: ArmarioPuertaIzquierda
-  prefab: {fileID: 919132149155446097, guid: cd55c60a7dc822240a38e8ab69cd12ae, type: 3}
+  prefab: {fileID: 4259227474921604456, guid: 62fd6127a6d4104448690899f73e6808, type: 3}
   precio: 50
   imagen: {fileID: -2968759142941918839, guid: e0ab0f0ddf1d0ba44b71efb427689f40, type: 3}

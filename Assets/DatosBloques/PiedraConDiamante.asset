@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PiedraConDiamante
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: PiedraConDiamante
-  prefab: {fileID: 919132149155446097, guid: 10da8e4f638e98d4f83bf1f5ecc7e483, type: 3}
+  prefab: {fileID: 682246893435906861, guid: 32213ecbd4c605a409c82eeffc9f7bf8, type: 3}
   precio: 75
   imagen: {fileID: 1339415990643436377, guid: c99d9b73f4c230d4b96d34bcdc17ac25, type: 3}

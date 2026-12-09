@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueRayadoAzul
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueRayadoAzul
-  prefab: {fileID: 919132149155446097, guid: e950e1eebee0cb94ab47d0ec71ccc7e1, type: 3}
+  prefab: {fileID: 5206773034997284165, guid: 9faddd08c206d6a4493f347f287d9166, type: 3}
   precio: 25
   imagen: {fileID: 4795631217167829209, guid: c26fccdb5b8d0044180624bd386590b8, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Lava
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Lava
-  prefab: {fileID: 919132149155446097, guid: 91981cca49308574e9dfca4d64df2f7a, type: 3}
+  prefab: {fileID: 696449376359022582, guid: 40826f89491f27147a63e6cbff62bbba, type: 3}
   precio: 15
   imagen: {fileID: -8890641348306671835, guid: e2c922fcbf2022640a0968f4f3bbf9c2, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Hojas
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Hojas
-  prefab: {fileID: 919132149155446097, guid: 3226a1847d539244181c2c5edd96e6e4, type: 3}
+  prefab: {fileID: 3823848069847000084, guid: 7876528b647d5584d9e59cdc02bfae1c, type: 3}
   precio: 10
   imagen: {fileID: 1767265700428005390, guid: d26297a574cba4b478cfee2643494696, type: 3}

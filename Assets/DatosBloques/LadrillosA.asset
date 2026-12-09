@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: LadrillosA
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: LadrillosA
-  prefab: {fileID: 919132149155446097, guid: f4033e948f3d719459a9bbcc2bb80eb9, type: 3}
+  prefab: {fileID: 2751824543069984947, guid: 75fe084f83831d44a8f4541c34095048, type: 3}
   precio: 20
   imagen: {fileID: 5307808173442371533, guid: 847b7a00b76af054a9853ecd7c59f924, type: 3}

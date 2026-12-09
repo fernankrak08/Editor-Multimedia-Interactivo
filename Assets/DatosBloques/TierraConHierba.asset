@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: TierraConHierba
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: TierraConHierba
-  prefab: {fileID: 919132149155446097, guid: 5f35447f0da9e384fb4375ccd0e3f8c4, type: 3}
+  prefab: {fileID: 3741942101407234168, guid: 8721605ea4020b54b96d1051fc6ddcb9, type: 3}
   precio: 8
   imagen: {fileID: -3172993114310907813, guid: f1f9c9e047487124da20e1d258c28eec, type: 3}

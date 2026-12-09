@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueRayadoVerde
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueRayadoVerde
-  prefab: {fileID: 919132149155446097, guid: 2e5ce2b52a804c14d838313dc08ed839, type: 3}
+  prefab: {fileID: 4090650801197629938, guid: 1f79b5a9edbbced48ab97471931f60d7, type: 3}
   precio: 25
   imagen: {fileID: 138848994109307893, guid: 96c4b0c77df24fd449db7e2470bd2830, type: 3}

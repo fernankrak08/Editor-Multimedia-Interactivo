@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Tierra
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Tierra
-  prefab: {fileID: 919132149155446097, guid: cec659a4e046f8c448fce6f0fb791da7, type: 3}
+  prefab: {fileID: 5934870681837518116, guid: af08964a95219a746a679bc59d855dd6, type: 3}
   precio: 5
   imagen: {fileID: 2236267909047920846, guid: addc5349c53577244b3ace7e98def5d3, type: 3}

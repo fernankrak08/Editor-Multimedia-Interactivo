@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: TroncoConHierba
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: TroncoConHierba
-  prefab: {fileID: 919132149155446097, guid: c2b14b15267e2be4e921ab2052f1aa64, type: 3}
+  prefab: {fileID: 5006015916712691892, guid: 7365bf4bb67f7f142ab2f7609c44648e, type: 3}
   precio: 15
   imagen: {fileID: 4068475061705639183, guid: c501ed9615730954585b5ae316b81f52, type: 3}

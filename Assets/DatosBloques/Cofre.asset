@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Cofre
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Cofre
-  prefab: {fileID: 919132149155446097, guid: fe804bfc26319fd43ab372903d05a430, type: 3}
+  prefab: {fileID: 1429921070747088309, guid: d6ecdb37de5edb24e86c48411978194d, type: 3}
   precio: 45
   imagen: {fileID: -8929714730241205940, guid: d07bd935a82e9e643918c87aa37f0845, type: 3}

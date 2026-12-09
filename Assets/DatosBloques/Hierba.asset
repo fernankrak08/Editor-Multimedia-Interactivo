@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Hierba
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Hierba
-  prefab: {fileID: 919132149155446097, guid: 40f09a44923f6f9408cead2146a002f0, type: 3}
+  prefab: {fileID: 5818673399211943914, guid: 228ea8c41b6352441978b3d1b08b820f, type: 3}
   precio: 8
   imagen: {fileID: 6240650512766050167, guid: 33d1fdb1315105a4ba5b08e8f0268c5c, type: 3}

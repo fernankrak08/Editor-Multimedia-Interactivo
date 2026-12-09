@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: LibreriaB
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: LibreriaB
-  prefab: {fileID: 919132149155446097, guid: bfc0d0632e249fe45aed0ecc2e326c44, type: 3}
+  prefab: {fileID: 4521510892330870290, guid: 23fc5a012b555654989825d18845f564, type: 3}
   precio: 65
   imagen: {fileID: -5819103220203155611, guid: 6e892e3bed6413949bcc34eebd6da6ca, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: TierraConNieve
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: TierraConNieve
-  prefab: {fileID: 919132149155446097, guid: 9419147c36ee46749abaa13078a18438, type: 3}
+  prefab: {fileID: 391747374083099035, guid: aa9dc62c41233db498e05d1bf2de18c9, type: 3}
   precio: 10
   imagen: {fileID: 1374656390726332808, guid: b2109ecbb2fb4104cb3999ce6b245893, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Ventana
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Ventana
-  prefab: {fileID: 919132149155446097, guid: 37ab663188803ee48ad4e6634af22f5c, type: 3}
+  prefab: {fileID: 1248327613144558649, guid: 20b70e62b73817146b5f8fbd79ead932, type: 3}
   precio: 45
   imagen: {fileID: -8412053068105918987, guid: a1c22aaeea7735c419266b4f730963b4, type: 3}

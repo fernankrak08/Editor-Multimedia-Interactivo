@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: GravaConHierba
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: GravaConHierba
-  prefab: {fileID: 919132149155446097, guid: 4a40be3a86280c34996678d9dc5819eb, type: 3}
+  prefab: {fileID: 5710874282454880585, guid: 7b7ce5a37c42ce447a868d40c3885ad0, type: 3}
   precio: 12
   imagen: {fileID: -2363058348848284848, guid: f98c55f4303ad2f4baf28b1ee0f56b42, type: 3}

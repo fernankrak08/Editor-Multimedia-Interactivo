@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueColorAzul
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueColorAzul
-  prefab: {fileID: 919132149155446097, guid: 1bce073a333286b40a9d0fefd03bb34c, type: 3}
+  prefab: {fileID: 8788116807983111642, guid: ddf592dd2e72005479983db7acaabf39, type: 3}
   precio: 20
   imagen: {fileID: -8951897472283684888, guid: d0cd04ca9fd3dba4dba5cbf4530453c6, type: 3}

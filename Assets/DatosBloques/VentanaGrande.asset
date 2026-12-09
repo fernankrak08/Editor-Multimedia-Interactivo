@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: VentanaGrande
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: VentanaGrande
-  prefab: {fileID: 919132149155446097, guid: 0a5343d063c634b43a1e51fa458fa422, type: 3}
+  prefab: {fileID: 3437355497029236637, guid: db12e3653967ea24f8aa7b11042d182b, type: 3}
   precio: 65
   imagen: {fileID: -3234792450428401059, guid: 9294f2d5ed060b247a2be1d9a47bb595, type: 3}

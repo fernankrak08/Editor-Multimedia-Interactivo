@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Puerta
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Puerta
-  prefab: {fileID: 919132149155446097, guid: 6dcd80f088b013d4fb5b39cad1d720f4, type: 3}
+  prefab: {fileID: 125894930050044732, guid: 7805e3d8d2994a649998aced897b0023, type: 3}
   precio: 45
   imagen: {fileID: -8909987091062915374, guid: 5b625573de4818c43be490132194e30f, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Cristal
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Cristal
-  prefab: {fileID: 919132149155446097, guid: 86ae946ddf5248047b60620e817208ad, type: 3}
+  prefab: {fileID: 4360583351457171433, guid: 02afddc7342db97439266e9be70a77d8, type: 3}
   precio: 40
   imagen: {fileID: -3078083934616155285, guid: ad3b43edfcb8fbe48b3ecae9caef353d, type: 3}

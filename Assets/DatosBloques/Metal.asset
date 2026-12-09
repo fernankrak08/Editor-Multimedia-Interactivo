@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Metal
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Metal
-  prefab: {fileID: 919132149155446097, guid: 3ad9ebed3bd5a9d45bc692de84cc3e69, type: 3}
+  prefab: {fileID: 4341610220226771400, guid: 9cfd1a5dfe1d6e34980e9ddf164662f1, type: 3}
   precio: 35
   imagen: {fileID: -8638448890813730969, guid: 8a68a6f7d9ca88143a19775bbd118dd9, type: 3}

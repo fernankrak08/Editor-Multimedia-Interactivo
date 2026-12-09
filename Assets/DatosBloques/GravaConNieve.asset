@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: GravaConNieve
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: GravaConNieve
-  prefab: {fileID: 919132149155446097, guid: 5a8ca030c11bb65419b2c0db453dd263, type: 3}
+  prefab: {fileID: 4429758074770952334, guid: be0e86c3cda199240ac1a98b850774b7, type: 3}
   precio: 15
   imagen: {fileID: 3624079355853646463, guid: a272b0a8d70cf69468f416e9d7ba13a3, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueColorVerde
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueColorVerde
-  prefab: {fileID: 919132149155446097, guid: 18b6554ab8ec4f940b1106b830c55fe7, type: 3}
+  prefab: {fileID: 4735969840645029653, guid: 8eee631adffadfc48aaee1f7f125f39f, type: 3}
   precio: 20
   imagen: {fileID: -75133415877491950, guid: ee1abd4adf5905d4babeb2d6e8709dda, type: 3}

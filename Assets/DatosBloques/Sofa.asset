@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Sofa
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Sofa
-  prefab: {fileID: 919132149155446097, guid: 266fbabe4152b5047a05458a21a291a4, type: 3}
+  prefab: {fileID: 453246866293340896, guid: 053d8e2c5e249f14bb985efd39281c6d, type: 3}
   precio: 80
   imagen: {fileID: -6288179971597629913, guid: 5640940ffb9272642983e95ab64a08a6, type: 3}

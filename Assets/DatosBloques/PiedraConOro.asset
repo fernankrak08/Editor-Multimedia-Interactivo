@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PiedraConOro
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: PiedraConOro
-  prefab: {fileID: 919132149155446097, guid: 7ed19c96f0e4e9b409c35c7e291d8dad, type: 3}
+  prefab: {fileID: 1723966313707740098, guid: 69f4ec9730f5be2478cd6b5eb9b3c280, type: 3}
   precio: 55
   imagen: {fileID: 5835035303372428143, guid: 7fbc1c4240efa624faa0bc5621ea744b, type: 3}

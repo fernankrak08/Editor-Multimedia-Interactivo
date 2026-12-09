@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: CamaRoja
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: CamaRoja
-  prefab: {fileID: 919132149155446097, guid: 18d9ae2a97e4d13499106ae0dc4282de, type: 3}
+  prefab: {fileID: 8803110635874658996, guid: 662dd1af616012546a178f3de3bf81eb, type: 3}
   precio: 65
   imagen: {fileID: 8007499776839716025, guid: c44bcc5a8e7b03f4e8e0fb3b94b19799, type: 3}

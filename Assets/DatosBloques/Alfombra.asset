@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Alfombra
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Alfombra
-  prefab: {fileID: 919132149155446097, guid: 1fb12c850f67d7d44a6b78077e28b250, type: 3}
+  prefab: {fileID: 3850198515551086161, guid: b2662c903c9560641a1862ab86475eb9, type: 3}
   precio: 25
   imagen: {fileID: 5656432527434878755, guid: a9f471d6b60dbbe4c9161c3657b03b73, type: 3}

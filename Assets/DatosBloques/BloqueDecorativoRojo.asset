@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueDecorativoRojo
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueDecorativoRojo
-  prefab: {fileID: 919132149155446097, guid: 90b9868eba437734bb81c4e2a7a28c15, type: 3}
+  prefab: {fileID: 1567072182250881778, guid: 1fee2fce051188c478ba8534ea103ab6, type: 3}
   precio: 30
   imagen: {fileID: 298427710286118334, guid: 0d59803e8bd8b3f4bb8b9fac5a76a7ea, type: 3}

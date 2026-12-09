@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: MesaDeNoche
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: MesaDeNoche
-  prefab: {fileID: 919132149155446097, guid: 5528dba573c422844b5ea53d90209d4c, type: 3}
+  prefab: {fileID: 70738914282440698, guid: dd7e6a28345375142b42bba3b331573e, type: 3}
   precio: 45
   imagen: {fileID: 17252672676417642, guid: 7adb8dcd55e775248ac2a28505017f16, type: 3}

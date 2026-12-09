@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: ArenaConHierba
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: ArenaConHierba
-  prefab: {fileID: 919132149155446097, guid: 7134296a7451b604b823f415e7cf1bc4, type: 3}
+  prefab: {fileID: 8300185988929577247, guid: 0c2deb6a2fa07df428d7f0733c3947ee, type: 3}
   precio: 12
   imagen: {fileID: -2747134889818606550, guid: d87e6723e07c42a4a8642087551d733e, type: 3}

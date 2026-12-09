@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Grava
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Grava
-  prefab: {fileID: 919132149155446097, guid: 5e720b762b3aa9c4481e557d088fccf7, type: 3}
+  prefab: {fileID: 6312050935314413575, guid: 26c7db695dccbd644aebdd6574b43f17, type: 3}
   precio: 8
   imagen: {fileID: -4316048921546068478, guid: 44f499edc8931264d9205ac9013924cb, type: 3}

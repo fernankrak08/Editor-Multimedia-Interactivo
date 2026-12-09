@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueDecorativoVerde
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueDecorativoVerde
-  prefab: {fileID: 919132149155446097, guid: d15c48722f9f2ad46bed4281228edccf, type: 3}
+  prefab: {fileID: 3213152513058939342, guid: 711f7e0ee435af7498e30725e567eea6, type: 3}
   precio: 30
   imagen: {fileID: -5905805432816507691, guid: cd23839a6805d624bb485cf3dd96324e, type: 3}

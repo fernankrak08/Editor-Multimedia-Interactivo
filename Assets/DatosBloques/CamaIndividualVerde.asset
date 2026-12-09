@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: CamaIndividualVerde
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: CamaIndividualVerde
-  prefab: {fileID: 919132149155446097, guid: 43668fdd7a478fe479d22c6fb71fde21, type: 3}
+  prefab: {fileID: 6612103244235108120, guid: 2729e348f238d49418100cc0138b754a, type: 3}
   precio: 50
   imagen: {fileID: 600911462577500967, guid: db3ff19587d4b3c4f9d461a6e34169f3, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: ArenaB
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: ArenaB
-  prefab: {fileID: 919132149155446097, guid: ec4edbed46c3f5844857754d176f7f58, type: 3}
+  prefab: {fileID: 1800787593120840750, guid: 9c0fabf2799c0c84e8f12598ad47536d, type: 3}
   precio: 8
   imagen: {fileID: -5927370436936276962, guid: e71aa1fc2ce54cf49bd0a8518871b8f7, type: 3}

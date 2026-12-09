@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: CamaIndividualAmarilla
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: CamaIndividualAmarilla
-  prefab: {fileID: 919132149155446097, guid: 0664112010fc0024a9fd2bb8249bbbf3, type: 3}
+  prefab: {fileID: 6985591311529558592, guid: d32212779b793674dadda83fe5630fea, type: 3}
   precio: 50
   imagen: {fileID: 5481648157482768226, guid: a7c663d6b4e26bb44866f6a5668f856f, type: 3}

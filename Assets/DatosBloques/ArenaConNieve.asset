@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: ArenaConNieve
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: ArenaConNieve
-  prefab: {fileID: 919132149155446097, guid: cf09658b53c80bd43af7dda70d199839, type: 3}
+  prefab: {fileID: 144051680064544645, guid: 4ad2333c027a01b4894050e4ef663bff, type: 3}
   precio: 15
   imagen: {fileID: 4545911834962791849, guid: 16d52aa8c2ef5fe48a10e0a951ebd324, type: 3}

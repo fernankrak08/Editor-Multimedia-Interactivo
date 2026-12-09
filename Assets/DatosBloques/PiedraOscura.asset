@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PiedraOscura
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: PiedraOscura
-  prefab: {fileID: 919132149155446097, guid: cd68eb249a4a1af4ab01299c3bbca21a, type: 3}
+  prefab: {fileID: 6192851172488571706, guid: 8369dfd5173986e4ea36494d21f83210, type: 3}
   precio: 25
   imagen: {fileID: 5714718252366485040, guid: a3a081a17fa3a3b4992b3f0beaab2ade, type: 3}

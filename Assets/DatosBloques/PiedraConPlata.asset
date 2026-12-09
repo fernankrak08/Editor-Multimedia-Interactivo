@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PiedraConPlata
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: PiedraConPlata
-  prefab: {fileID: 919132149155446097, guid: f3b1e5e1b7a8fa647b533d394ecf3b67, type: 3}
+  prefab: {fileID: 4163621896029917552, guid: d8364a765089c8f4ca66d47d66027c9b, type: 3}
   precio: 35
   imagen: {fileID: 3021240295948570072, guid: 73eb1d14a7039ff4b996272d30a335e6, type: 3}

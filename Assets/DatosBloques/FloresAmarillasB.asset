@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: FloresAmarillasB
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: FloresAmarillasB
-  prefab: {fileID: 919132149155446097, guid: 03ef5644b0c33a34ebeca5dd52e6fc5d, type: 3}
+  prefab: {fileID: 8877203402561759175, guid: f2e9f7046ed1edc4cacf168531a8bbe4, type: 3}
   precio: 15
   imagen: {fileID: 1664364902820116971, guid: 2a5cfcd8d64809d4d910a05c88a8bce3, type: 3}

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Mesa
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Mesa
-  prefab: {fileID: 919132149155446097, guid: c71adb3ada6398a45848ec88c00ba532, type: 3}
+  prefab: {fileID: 3095910214055417374, guid: 4188336c1368ae345b8386b9c826c149, type: 3}
   precio: 35
   imagen: {fileID: 7121819778050679306, guid: 07b68cc2259863c4ea51c385f5798f74, type: 3}

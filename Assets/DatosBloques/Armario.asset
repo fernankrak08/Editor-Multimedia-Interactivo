@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Armario
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Armario
-  prefab: {fileID: 919132149155446097, guid: d46bff0498354ec43b4216055c0fad22, type: 3}
+  prefab: {fileID: 4370517326094881004, guid: 6e9de09e7d0e08048b6e899a8dd4859c, type: 3}
   precio: 60
   imagen: {fileID: -8276718531698713558, guid: bf4738ac3065a2f46a68ed52792ea560, type: 3}

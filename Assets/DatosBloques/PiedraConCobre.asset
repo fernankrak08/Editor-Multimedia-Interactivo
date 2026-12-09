@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: PiedraConCobre
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: PiedraConCobre
-  prefab: {fileID: 919132149155446097, guid: 2c3b4c2bdcbca344995022c221c0f89e, type: 3}
+  prefab: {fileID: 4065393520648615506, guid: c5cae0334977b6c4d8dba81c26759ed1, type: 3}
   precio: 20
   imagen: {fileID: 3899806960331570481, guid: 9f2b703469dfb4e4bbe22a6fca33a52e, type: 3}

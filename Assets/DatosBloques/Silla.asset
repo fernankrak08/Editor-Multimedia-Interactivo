@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Silla
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Silla
-  prefab: {fileID: 919132149155446097, guid: 87cf8c55526d94f459d2887578d794f3, type: 3}
+  prefab: {fileID: 9022282583339403391, guid: 7ea0cf3df4628ce469561f947d53fd8e, type: 3}
   precio: 35
   imagen: {fileID: 2219330145117181386, guid: f3e68947dadd2674aa20e9790c80a47d, type: 3}

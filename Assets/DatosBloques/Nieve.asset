@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Nieve
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Nieve
-  prefab: {fileID: 919132149155446097, guid: 324cec6646484724c8899c55e1ba66db, type: 3}
+  prefab: {fileID: 7166856711386749991, guid: 10701fd83cd58a8478915485f9cae647, type: 3}
   precio: 10
   imagen: {fileID: -4427008057086412722, guid: 762a42b3861e2b748998964540624760, type: 3}

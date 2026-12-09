@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BloqueDecorativoAmarillo
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: BloqueDecorativoAmarillo
-  prefab: {fileID: 919132149155446097, guid: e35c91586c6f95e48b711b7888d14de9, type: 3}
+  prefab: {fileID: 2186324552420780236, guid: 732f1b7d008542e40af433287391d292, type: 3}
   precio: 30
   imagen: {fileID: 5535477354079711856, guid: d80aa597f3831a044b01f155cf791a2a, type: 3}

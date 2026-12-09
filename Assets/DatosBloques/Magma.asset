@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Magma
   m_EditorClassIdentifier: Assembly-CSharp::DatosBloques
   nombre: Magma
-  prefab: {fileID: 919132149155446097, guid: b465e85d39390f3418b723da33862151, type: 3}
+  prefab: {fileID: 2981161552367748172, guid: 790f4ec6a7cdf2f40ba66c1cec0d06a3, type: 3}
   precio: 25
   imagen: {fileID: 6649705915440041061, guid: 22c93b8aebe3feb49a1f2fe64a30f256, type: 3}
