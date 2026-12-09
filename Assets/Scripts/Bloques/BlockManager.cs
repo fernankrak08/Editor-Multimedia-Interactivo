@@ -63,7 +63,7 @@ public class BlockManager : MonoBehaviour
                 {
                     if (monedas >= bloqueSeleccionado.precio)
                     {
-                        monedas = monedas - bloqueSeleccionado.precio;
+                        monedas -= bloqueSeleccionado.precio;
 
                         bloqueSeleccionado = null;
                         bloqueActual = null;
@@ -90,6 +90,9 @@ public class BlockManager : MonoBehaviour
         bloqueSeleccionado = datos;
 
         bloqueActual = Instantiate(datos.prefab);
+
+        GuardarPrecio guardarPrecio = bloqueActual.AddComponent<GuardarPrecio>();
+        guardarPrecio.precio = datos.precio;
 
         colliderBloque = bloqueActual.GetComponent<BoxCollider>();
 
