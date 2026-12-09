@@ -19,6 +19,7 @@ public class EditorManager : MonoBehaviour
         CanvasMover.SetActive(false);
         CanvasRotar.SetActive(false);
         CanvasEliminar.SetActive(false);
+        destruccionManager.enabled = false;
     }
 
     void Update()
