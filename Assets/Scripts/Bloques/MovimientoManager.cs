@@ -1,8 +1,9 @@
-
 using UnityEngine;
 
 public class MovimientoManager : MonoBehaviour
 {
+    [SerializeField] EditorManager editor;
+
     [SerializeField] float alturaCaida = 1.5f;
     [SerializeField] float duracionCaida = 0.5f;
 
@@ -26,9 +27,9 @@ public class MovimientoManager : MonoBehaviour
         Ray rayo = Camera.main.ScreenPointToRay(Input.mousePosition);
         RaycastHit hit;
 
-        if (Input.GetMouseButtonDown(0))
+        if (objetoSeleccionado == null)
         {
-            if (objetoSeleccionado == null)
+            if (Input.GetMouseButtonDown(0))
             {
                 if (Physics.Raycast(rayo, out hit))
                 {
@@ -45,44 +46,53 @@ public class MovimientoManager : MonoBehaviour
                         QuitarResaltado(objetoResaltado);
                         objetoResaltado = null;
 
+                        editor.VolverInterfaz();
+                        return;
                     }
                 }
             }
-            else
+        }
+        else
+        {
+            if (Input.GetMouseButton(0))
+            {
+                Vector3 tamaño = colliderObjeto.bounds.extents;
+
+                objetoSeleccionado.SetActive(false);
+
+                if (Physics.Raycast(rayo, out hit))
+                {
+                    Vector3 distancia = new Vector3(
+                        Mathf.Abs(hit.normal.x) * tamaño.x,
+                        Mathf.Abs(hit.normal.y) * tamaño.y,
+                        Mathf.Abs(hit.normal.z) * tamaño.z
+                    );
+
+                    objetoSeleccionado.transform.position =
+                        hit.point + Vector3.Scale(hit.normal, distancia);
+                }
+
+                objetoSeleccionado.SetActive(true);
+            }
+
+            if (Input.GetMouseButtonUp(0))
             {
                 QuitarResaltado(objetoSeleccionado);
 
                 Vector3 posicionFinal = objetoSeleccionado.transform.position;
 
-                objetoSeleccionado.transform.position = posicionFinal + Vector3.up * alturaCaida;
+                objetoSeleccionado.transform.position =
+                    posicionFinal + Vector3.up * alturaCaida;
 
-                LeanTween.move(objetoSeleccionado, posicionFinal, duracionCaida).setEase(LeanTweenType.easeOutCubic);
+                LeanTween.move(objetoSeleccionado, posicionFinal, duracionCaida)
+                    .setEase(LeanTweenType.easeOutCubic);
 
                 objetoSeleccionado = null;
                 colliderObjeto = null;
             }
         }
 
-        if (objetoSeleccionado != null)
-        {
-            Vector3 tamaño = colliderObjeto.bounds.extents;
-
-            objetoSeleccionado.SetActive(false);
-
-            if (Physics.Raycast(rayo, out hit))
-            {
-                Vector3 distancia = new Vector3(
-                    Mathf.Abs(hit.normal.x) * tamaño.x,
-                    Mathf.Abs(hit.normal.y) * tamaño.y,
-                    Mathf.Abs(hit.normal.z) * tamaño.z
-                );
-
-                objetoSeleccionado.transform.position = hit.point + Vector3.Scale(hit.normal, distancia);
-            }
-
-            objetoSeleccionado.SetActive(true);
-        }
-        else
+        if (objetoSeleccionado == null)
         {
             if (Physics.Raycast(rayo, out hit) && hit.collider.CompareTag("Bloques"))
             {

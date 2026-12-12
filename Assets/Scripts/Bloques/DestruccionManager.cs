@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class DestruccionManager : MonoBehaviour
 {
+    [SerializeField] EditorManager editor;
     [SerializeField] BlockManager blockManager;
     [SerializeField] GameObject panelConfirmacion;
     [SerializeField] float alturaSubida = 8f;
@@ -65,6 +66,14 @@ public class DestruccionManager : MonoBehaviour
                         panelConfirmacion.SetActive(true);
                     }
                 }
+                else
+                {
+                    QuitarResaltado(objetoResaltado);
+                    objetoResaltado = null;
+
+                    editor.VolverInterfaz();
+                    return;
+                }
             }
         }
     }
@@ -80,10 +89,12 @@ public class DestruccionManager : MonoBehaviour
 
             blockManager.monedas += objetoSeleccionado.precio;
 
-            LeanTween.moveY(bloque, bloque.transform.position.y + alturaSubida, duracionSubida).setEase(LeanTweenType.easeInCubic).setOnComplete(() =>
-            {
-                Destroy(bloque);
-            });
+            LeanTween.moveY(bloque, bloque.transform.position.y + alturaSubida, duracionSubida)
+                .setEase(LeanTweenType.easeInCubic)
+                .setOnComplete(() =>
+                {
+                    Destroy(bloque);
+                });
 
             objetoSeleccionado = null;
             panelConfirmacion.SetActive(false);

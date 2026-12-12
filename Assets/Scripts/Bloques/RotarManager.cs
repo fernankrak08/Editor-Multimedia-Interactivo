@@ -1,8 +1,16 @@
+
 using UnityEngine;
 
 public class RotarManager : MonoBehaviour
 {
+    [SerializeField] EditorManager editor;
+
     [SerializeField] float movimientoParaGirar = 2f;
+
+    [SerializeField] float rotacionX = 0f;
+    [SerializeField] float rotacionY = 90f;
+    [SerializeField] float rotacionZ = 0f;
+
     [SerializeField] float alturaCaida = 1.5f;
     [SerializeField] float duracionCaida = 0.5f;
 
@@ -40,6 +48,14 @@ public class RotarManager : MonoBehaviour
                         objetoResaltado = null;
                         AplicarResaltado(objetoSeleccionado);
                     }
+                    else
+                    {
+                        QuitarResaltado(objetoResaltado);
+                        objetoResaltado = null;
+
+                        editor.VolverInterfaz();
+                        return;
+                    }
                 }
             }
 
@@ -72,7 +88,8 @@ public class RotarManager : MonoBehaviour
 
                 objetoSeleccionado.transform.position = posicionFinal + Vector3.up * alturaCaida;
 
-                LeanTween.move(objetoSeleccionado, posicionFinal, duracionCaida).setEase(LeanTweenType.easeOutCubic);
+                LeanTween.move(objetoSeleccionado, posicionFinal, duracionCaida)
+                    .setEase(LeanTweenType.easeOutCubic);
 
                 objetoSeleccionado = null;
                 objetoResaltado = null;
@@ -84,13 +101,15 @@ public class RotarManager : MonoBehaviour
 
                 if (movimientoAcumulado >= movimientoParaGirar)
                 {
-                    objetoSeleccionado.transform.Rotate(0, 90, 0, Space.World);
+                    objetoSeleccionado.transform.Rotate(rotacionX,rotacionY,rotacionZ,Space.World);
+
                     movimientoAcumulado -= movimientoParaGirar;
                 }
 
                 if (movimientoAcumulado <= -movimientoParaGirar)
                 {
-                    objetoSeleccionado.transform.Rotate(0, -90, 0, Space.World);
+                    objetoSeleccionado.transform.Rotate(-rotacionX,-rotacionY,-rotacionZ,Space.World);
+
                     movimientoAcumulado += movimientoParaGirar;
                 }
             }
