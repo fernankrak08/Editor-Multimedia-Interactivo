@@ -301,6 +301,8 @@ MonoBehaviour:
   imagenNoDinero: {fileID: 1272017339}
   alturaCaida: 3
   duracionCaida: 0.5
+  colorSeleccion: {r: 0, g: 1, b: 0, a: 1}
+  intensidadVerde: 0.7
   monedas: 10000
 --- !u!4 &2286202
 Transform:
@@ -3747,9 +3749,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 88e94d4fd55a4024a9ff4248f00daf10, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoManager
-  editor: {fileID: 567181464}
   alturaCaida: 3
   duracionCaida: 0.5
+  colorSeleccion: {r: 0, g: 1, b: 0, a: 1}
+  intensidadVerde: 0.7
 --- !u!4 &241112187
 Transform:
   m_ObjectHideFlags: 0
@@ -4025,10 +4028,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b76ffc7eef9a55f429bf7039d92783c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotarManager
-  editor: {fileID: 567181464}
   movimientoParaGirar: 2
   alturaCaida: 3
   duracionCaida: 0.5
+  colorSeleccion: {r: 0, g: 1, b: 0, a: 1}
+  intensidadVerde: 0.7
 --- !u!4 &261882563
 Transform:
   m_ObjectHideFlags: 0
@@ -18824,6 +18828,8 @@ MonoBehaviour:
   panelConfirmacion: {fileID: 767696243}
   alturaSubida: 8
   duracionSubida: 0.25
+  colorSeleccion: {r: 1, g: 0, b: 0, a: 1}
+  intensidadRojo: 0.7
 --- !u!4 &1241369271
 Transform:
   m_ObjectHideFlags: 0

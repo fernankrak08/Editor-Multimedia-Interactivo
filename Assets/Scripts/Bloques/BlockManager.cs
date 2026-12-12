@@ -10,15 +10,22 @@ public class BlockManager : MonoBehaviour
     [SerializeField] float alturaCaida = 1.5f;
     [SerializeField] float duracionCaida = 0.5f;
 
+    [SerializeField] Color colorSeleccion = Color.green;
+    [SerializeField, Range(0f, 1f)] float intensidadVerde = 0.2f;
+
     public int monedas = 1000;
 
     DatosBloques bloqueSeleccionado;
     GameObject bloqueActual;
     BoxCollider colliderBloque;
 
+    MaterialPropertyBlock propiedadesMaterial;
+
     void Start()
     {
         imagenNoDinero.gameObject.SetActive(false);
+
+        propiedadesMaterial = new MaterialPropertyBlock();
     }
 
     void Update()
@@ -68,6 +75,8 @@ public class BlockManager : MonoBehaviour
                     {
                         monedas -= bloqueSeleccionado.precio;
 
+                        QuitarResaltado();
+
                         Vector3 posicionFinal = bloqueActual.transform.position;
 
                         bloqueActual.transform.position = posicionFinal + Vector3.up * alturaCaida;
@@ -105,7 +114,47 @@ public class BlockManager : MonoBehaviour
 
         colliderBloque = bloqueActual.GetComponent<BoxCollider>();
 
+        AplicarResaltado();
+
         panelBloques.SetActive(false);
         imagenNoDinero.gameObject.SetActive(false);
+    }
+
+    void AplicarResaltado()
+    {
+        Renderer renderizador = bloqueActual.GetComponent<Renderer>();
+
+        renderizador.GetPropertyBlock(propiedadesMaterial);
+
+        Color colorOriginal;
+
+        if (renderizador.sharedMaterial.HasProperty("_BaseColor"))
+        {
+            colorOriginal = renderizador.sharedMaterial.GetColor("_BaseColor");
+        }
+        else
+        {
+            colorOriginal = renderizador.sharedMaterial.GetColor("_Color");
+        }
+
+        Color colorFinal = Color.Lerp(colorOriginal, colorSeleccion, intensidadVerde);
+
+        if (renderizador.sharedMaterial.HasProperty("_BaseColor"))
+        {
+            propiedadesMaterial.SetColor("_BaseColor", colorFinal);
+        }
+        else
+        {
+            propiedadesMaterial.SetColor("_Color", colorFinal);
+        }
+
+        renderizador.SetPropertyBlock(propiedadesMaterial);
+    }
+
+    void QuitarResaltado()
+    {
+        Renderer renderizador = bloqueActual.GetComponent<Renderer>();
+
+        renderizador.SetPropertyBlock(null);
     }
 }
