@@ -2,12 +2,24 @@ using UnityEngine;
 
 public class EditorManager : MonoBehaviour
 {
-   
     [SerializeField] GameObject CanvasInterfaz;
     [SerializeField] GameObject CanvasCrear;
     [SerializeField] GameObject CanvasMover;
     [SerializeField] GameObject CanvasRotar;
     [SerializeField] GameObject CanvasEliminar;
+
+    [SerializeField] GameObject ImageInformacionCrear;
+    [SerializeField] GameObject ButtonInformacionCrear;
+
+    [SerializeField] GameObject ImageInformacionMover;
+    [SerializeField] GameObject ButtonInformacionMover;
+
+    [SerializeField] GameObject ImageInformacionRotar;
+    [SerializeField] GameObject ButtonInformacionRotar;
+
+    [SerializeField] GameObject ImageInformacionEliminar;
+    [SerializeField] GameObject ButtonInformacionEliminar;
+
     [SerializeField] MovimientoManager movimientoManager;
     [SerializeField] RotarManager rotarManager;
     [SerializeField] DestruccionManager destruccionManager;
@@ -21,6 +33,7 @@ public class EditorManager : MonoBehaviour
         CanvasMover.SetActive(false);
         CanvasRotar.SetActive(false);
         CanvasEliminar.SetActive(false);
+
         movimientoManager.enabled = false;
         rotarManager.enabled = false;
         destruccionManager.enabled = false;
@@ -47,28 +60,50 @@ public class EditorManager : MonoBehaviour
         }
 
         estadoActual = nuevoEstado;
-
         estadoActual.Entrar(this);
     }
 
     public void BotonCrear()
     {
-        CambiarEstado(new EstadoCrear(CanvasInterfaz, CanvasCrear));
+        CambiarEstado(new EstadoCrear(
+            CanvasInterfaz,
+            CanvasCrear,
+            ImageInformacionCrear,
+            ButtonInformacionCrear
+        ));
     }
 
     public void BotonMover()
     {
-        CambiarEstado(new EstadoMover(CanvasInterfaz, CanvasMover, movimientoManager));
+        CambiarEstado(new EstadoMover(
+            CanvasInterfaz,
+            CanvasMover,
+            movimientoManager,
+            ImageInformacionMover,
+            ButtonInformacionMover
+        ));
     }
 
     public void BotonRotar()
     {
-        CambiarEstado(new EstadoRotar(CanvasInterfaz, CanvasRotar, rotarManager));
+        CambiarEstado(new EstadoRotar(
+            CanvasInterfaz,
+            CanvasRotar,
+            rotarManager,
+            ImageInformacionRotar,
+            ButtonInformacionRotar
+        ));
     }
 
     public void BotonEliminar()
     {
-        CambiarEstado(new EstadoEliminar(CanvasInterfaz, CanvasEliminar, destruccionManager));
+        CambiarEstado(new EstadoEliminar(
+            CanvasInterfaz,
+            CanvasEliminar,
+            destruccionManager,
+            ImageInformacionEliminar,
+            ButtonInformacionEliminar
+        ));
     }
 
     public void VolverInterfaz()
@@ -79,5 +114,4 @@ public class EditorManager : MonoBehaviour
             estadoActual = null;
         }
     }
-
 }

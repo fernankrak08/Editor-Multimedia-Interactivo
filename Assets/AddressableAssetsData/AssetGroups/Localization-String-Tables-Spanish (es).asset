@@ -21,6 +21,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-es
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e15a10b567e446945b1824d4d0fa8356
+    m_Address: Informacion_es
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e75fa3f81a63bc24b82bf0cf719f7e15
     m_Address: Monedero_es
     m_ReadOnly: 1

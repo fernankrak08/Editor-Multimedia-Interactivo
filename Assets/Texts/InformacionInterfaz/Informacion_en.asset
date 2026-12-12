@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Informacion_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 03140e68da5486b46a49362d692fbd3d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 69232316416
+    m_Localized: 'Welcome to your Block Editor!
+
+
+      Create and customize your
+      own world using the four available tools:
+
+
+      -Create: add new blocks to
+      the scene.
+
+
+      -Move: change the position of blocks.
+
+
+      -Rotate: rotate
+      blocks to place them however you like.
+
+
+      -Delete: remove blocks and get
+      your coins back.
+
+
+      Explore, build and let your imagination run wild!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16908880531456
+    m_Localized: Select the block you want to add to your world. Then, move the cursor
+      to the desired position and click to place it. Make sure you have enough coins
+      to buy it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17058424246272
+    m_Localized: Click on a block to select it. Move the cursor to the new position
+      and click again to place it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17107560517632
+    m_Localized: "Select a block by clicking on it. Move the mouse left or right
+      to rotate it in 90\xB0 increments, then click again to finish."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17143249850368
+    m_Localized: Click on the block you want to delete. A confirmation window will
+      appear. If you confirm, the block will disappear and you will get back the
+      coins it cost.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

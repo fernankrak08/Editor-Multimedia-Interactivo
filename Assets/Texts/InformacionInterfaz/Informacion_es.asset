@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Informacion_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 03140e68da5486b46a49362d692fbd3d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 69232316416
+    m_Localized: "\xA1Bienvenido a tu editor de bloques!\n\nCrea y personaliza tu
+      propio mundo utilizando las cuatro herramientas disponibles:\n\n-Crear: a\xF1ade
+      nuevos bloques al escenario.\n\n-Mover: cambia la posici\xF3n de los bloques.\n\n-Rotar:
+      gira los bloques para colocarlos como quieras.\n\n-Eliminar: elimina bloques
+      y recupera las monedas utilizadas.\n\n\xA1Explora, construye y deja volar tu
+      imaginaci\xF3n!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16908880531456
+    m_Localized: "Selecciona el bloque que quieras a\xF1adir a tu mundo. Despu\xE9s,
+      mueve el cursor hasta la posici\xF3n deseada y haz clic para colocarlo. Comprueba
+      que tienes suficientes monedas para comprarlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17058424246272
+    m_Localized: "Haz clic sobre un bloque para seleccionarlo. Mueve el cursor hasta
+      la nueva posici\xF3n y vuelve a hacer clic para colocarlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17107560517632
+    m_Localized: "Selecciona un bloque haciendo clic sobre \xE9l. Mueve el rat\xF3n
+      hacia la izquierda o derecha para girarlo en intervalos de 90\xB0 y vuelve
+      a hacer clic para finalizar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17143249850368
+    m_Localized: "Haz clic sobre el bloque que quieras eliminar. Aparecer\xE1 una
+      ventana de confirmaci\xF3n. Si aceptas, el bloque desaparecer\xE1 y recuperar\xE1s
+      las monedas que cost\xF3."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
