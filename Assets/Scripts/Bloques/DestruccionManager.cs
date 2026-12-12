@@ -4,6 +4,7 @@ public class DestruccionManager : MonoBehaviour
 {
     [SerializeField] EditorManager editor;
     [SerializeField] BlockManager blockManager;
+    [SerializeField] AudioManager audioManager;
     [SerializeField] GameObject panelConfirmacion;
     [SerializeField] float alturaSubida = 8f;
     [SerializeField] float duracionSubida = 0.25f;
@@ -89,6 +90,9 @@ public class DestruccionManager : MonoBehaviour
 
             blockManager.monedas += objetoSeleccionado.precio;
 
+            audioManager.ReproducirEliminarBloque();
+            audioManager.ReproducirGanarMonedas();
+
             LeanTween.moveY(bloque, bloque.transform.position.y + alturaSubida, duracionSubida)
                 .setEase(LeanTweenType.easeInCubic)
                 .setOnComplete(() =>
@@ -152,3 +156,4 @@ public class DestruccionManager : MonoBehaviour
         }
     }
 }
+

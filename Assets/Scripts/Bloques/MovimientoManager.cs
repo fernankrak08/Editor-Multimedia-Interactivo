@@ -3,6 +3,7 @@ using UnityEngine;
 public class MovimientoManager : MonoBehaviour
 {
     [SerializeField] EditorManager editor;
+    [SerializeField] AudioManager audioManager;
 
     [SerializeField] float alturaCaida = 1.5f;
     [SerializeField] float duracionCaida = 0.5f;
@@ -78,6 +79,8 @@ public class MovimientoManager : MonoBehaviour
             if (Input.GetMouseButtonUp(0))
             {
                 QuitarResaltado(objetoSeleccionado);
+
+                audioManager.ReproducirColocarBloque();
 
                 Vector3 posicionFinal = objetoSeleccionado.transform.position;
 

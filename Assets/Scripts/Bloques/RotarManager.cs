@@ -1,9 +1,9 @@
-
 using UnityEngine;
 
 public class RotarManager : MonoBehaviour
 {
     [SerializeField] EditorManager editor;
+    [SerializeField] AudioManager audioManager;
 
     [SerializeField] float movimientoParaGirar = 2f;
 
@@ -101,14 +101,18 @@ public class RotarManager : MonoBehaviour
 
                 if (movimientoAcumulado >= movimientoParaGirar)
                 {
-                    objetoSeleccionado.transform.Rotate(rotacionX,rotacionY,rotacionZ,Space.World);
+                    objetoSeleccionado.transform.Rotate(rotacionX, rotacionY, rotacionZ, Space.World);
+
+                    audioManager.ReproducirGirarBloque();
 
                     movimientoAcumulado -= movimientoParaGirar;
                 }
 
                 if (movimientoAcumulado <= -movimientoParaGirar)
                 {
-                    objetoSeleccionado.transform.Rotate(-rotacionX,-rotacionY,-rotacionZ,Space.World);
+                    objetoSeleccionado.transform.Rotate(-rotacionX, -rotacionY, -rotacionZ, Space.World);
+
+                    audioManager.ReproducirGirarBloque();
 
                     movimientoAcumulado += movimientoParaGirar;
                 }

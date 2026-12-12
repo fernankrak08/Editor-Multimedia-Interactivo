@@ -6,6 +6,7 @@ public class BlockManager : MonoBehaviour
     [SerializeField] GameObject panelBloques;
     [SerializeField] TMP_Text textoMonedas;
     [SerializeField] UnityEngine.UI.Image imagenNoDinero;
+    [SerializeField] AudioManager audioManager;
 
     [SerializeField] float alturaCaida = 1.5f;
     [SerializeField] float duracionCaida = 0.5f;
@@ -75,6 +76,8 @@ public class BlockManager : MonoBehaviour
                     {
                         monedas -= bloqueSeleccionado.precio;
 
+                        audioManager.ReproducirColocarBloque();
+
                         QuitarResaltado();
 
                         Vector3 posicionFinal = bloqueActual.transform.position;
@@ -92,6 +95,8 @@ public class BlockManager : MonoBehaviour
                     }
                     else
                     {
+                        audioManager.ReproducirNoTenerDinero();
+
                         imagenNoDinero.gameObject.SetActive(true);
                     }
                 }
