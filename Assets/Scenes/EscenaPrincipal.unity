@@ -133,7 +133,7 @@ GameObject:
   - component: {fileID: 1360114}
   - component: {fileID: 1360113}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaIndividualVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -170,7 +170,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: efc4c88e8207307438257261761aca96, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1564927674}
 --- !u!114 &1360114
@@ -310,13 +310,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BlockManager
   panelBloques: {fileID: 1010225638}
   textoMonedas: {fileID: 1732863026}
-  imagenNoDinero: {fileID: 1272017339}
+  imagenNoDinero: {fileID: 588216850}
   audioManager: {fileID: 95366061}
   alturaCaida: 3
   duracionCaida: 0.5
   colorSeleccion: {r: 0, g: 1, b: 0, a: 1}
   intensidadVerde: 0.7
-  monedas: 7
+  monedas: 1000
 --- !u!4 &2286202
 Transform:
   m_ObjectHideFlags: 0
@@ -346,7 +346,7 @@ GameObject:
   - component: {fileID: 6304145}
   - component: {fileID: 6304144}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaIndividualRoja
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -383,7 +383,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: c32de5de80e6ab045b76e53005c8dc7d, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1794730321}
 --- !u!114 &6304145
@@ -506,7 +506,7 @@ GameObject:
   - component: {fileID: 8724646}
   - component: {fileID: 8724645}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLibreriaB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -543,7 +543,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 09c51e61c5a338c4398c70aebb5123aa, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1301719802}
 --- !u!114 &8724646
@@ -664,7 +664,7 @@ GameObject:
   - component: {fileID: 26861658}
   - component: {fileID: 26861657}
   m_Layer: 5
-  m_Name: Image (58)
+  m_Name: ImagePiedraConDiamante
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -741,7 +741,7 @@ GameObject:
   - component: {fileID: 36294821}
   - component: {fileID: 36294820}
   m_Layer: 5
-  m_Name: Image (24)
+  m_Name: ImageFloresRojas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -818,7 +818,7 @@ GameObject:
   - component: {fileID: 44837215}
   - component: {fileID: 44837214}
   m_Layer: 5
-  m_Name: Image (5)
+  m_Name: ImageCamaVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -895,7 +895,7 @@ GameObject:
   - component: {fileID: 46664997}
   - component: {fileID: 46664996}
   m_Layer: 5
-  m_Name: Image (25)
+  m_Name: ImageHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1116,7 +1116,7 @@ GameObject:
   - component: {fileID: 55504575}
   - component: {fileID: 55504574}
   m_Layer: 5
-  m_Name: Image (4)
+  m_Name: ImageArmarioPuertaIzquierda
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1193,7 +1193,7 @@ GameObject:
   - component: {fileID: 58979094}
   - component: {fileID: 58979093}
   m_Layer: 5
-  m_Name: Image (43)
+  m_Name: ImageCamaRoja
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1270,7 +1270,7 @@ GameObject:
   - component: {fileID: 90362168}
   - component: {fileID: 90362167}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextPiedra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1458,7 +1458,7 @@ GameObject:
   - component: {fileID: 107374002}
   - component: {fileID: 107374001}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextCamaIndividualAmarilla '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1595,7 +1595,7 @@ GameObject:
   - component: {fileID: 134794513}
   - component: {fileID: 134794512}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextBloqueColorAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1734,7 +1734,7 @@ GameObject:
   - component: {fileID: 136612746}
   - component: {fileID: 136612745}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1771,7 +1771,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 97927a18071dbad45af47ddb9d492b61, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 914195613}
 --- !u!114 &136612746
@@ -1892,7 +1892,7 @@ GameObject:
   - component: {fileID: 138529996}
   - component: {fileID: 138529995}
   m_Layer: 5
-  m_Name: Image (21)
+  m_Name: ImageCamaAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1971,7 +1971,7 @@ GameObject:
   - component: {fileID: 138656417}
   - component: {fileID: 138656416}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonFloresRojas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2008,7 +2008,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: b24b8cbd67532d4429db3e24b3833635, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1975890584}
 --- !u!114 &138656417
@@ -2129,7 +2129,7 @@ GameObject:
   - component: {fileID: 163194672}
   - component: {fileID: 163194671}
   m_Layer: 5
-  m_Name: Image (52)
+  m_Name: ImageHorno
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2206,7 +2206,7 @@ GameObject:
   - component: {fileID: 166013930}
   - component: {fileID: 166013929}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextTroncoConNieve '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2343,7 +2343,7 @@ GameObject:
   - component: {fileID: 171366460}
   - component: {fileID: 171366459}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2480,7 +2480,7 @@ GameObject:
   - component: {fileID: 172745163}
   - component: {fileID: 172745162}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCristal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2617,7 +2617,7 @@ GameObject:
   - component: {fileID: 180877973}
   - component: {fileID: 180877972}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextLadrillosB '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2932,7 +2932,7 @@ GameObject:
   - component: {fileID: 208623064}
   - component: {fileID: 208623063}
   m_Layer: 5
-  m_Name: Image (22)
+  m_Name: ImageCamaIndividualAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3011,7 +3011,7 @@ GameObject:
   - component: {fileID: 214303871}
   - component: {fileID: 214303870}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPiedraConCobre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3048,7 +3048,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 0abbc2925b6ec0743bceb30c819b1800, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1761950416}
 --- !u!114 &214303871
@@ -3171,7 +3171,7 @@ GameObject:
   - component: {fileID: 218298813}
   - component: {fileID: 218298812}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaIndividualAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3208,7 +3208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: bc8120827a00c584db20ac4b9735856c, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 739266152}
 --- !u!114 &218298813
@@ -3509,7 +3509,7 @@ GameObject:
   - component: {fileID: 221855530}
   - component: {fileID: 221855529}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueRayadoAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3546,7 +3546,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 77724235926d36c4397431fe48e9be34, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 428635289}
 --- !u!114 &221855530
@@ -3667,7 +3667,7 @@ GameObject:
   - component: {fileID: 222873292}
   - component: {fileID: 222873291}
   m_Layer: 5
-  m_Name: Image (65)
+  m_Name: ImageMesaDeNoche
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3746,7 +3746,7 @@ GameObject:
   - component: {fileID: 223541193}
   - component: {fileID: 223541192}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLava
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3783,7 +3783,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 4084e86ea2e5ade40b74298e6c76e831, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1978144409}
 --- !u!114 &223541193
@@ -3954,7 +3954,7 @@ GameObject:
   - component: {fileID: 241704063}
   - component: {fileID: 241704062}
   m_Layer: 5
-  m_Name: Image (51)
+  m_Name: ImageHierbaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4031,7 +4031,7 @@ GameObject:
   - component: {fileID: 242380779}
   - component: {fileID: 242380778}
   m_Layer: 5
-  m_Name: Image (55)
+  m_Name: ImageLibreriaB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4108,7 +4108,7 @@ GameObject:
   - component: {fileID: 254849001}
   - component: {fileID: 254849000}
   m_Layer: 5
-  m_Name: Image (11)
+  m_Name: ImageCamaIndividualVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4239,7 +4239,7 @@ GameObject:
   - component: {fileID: 265162078}
   - component: {fileID: 265162077}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextHorno
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4378,7 +4378,7 @@ GameObject:
   - component: {fileID: 278676780}
   - component: {fileID: 278676779}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonSofa
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4415,7 +4415,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 574dbd38d94536b4585729c22ce8c102, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1588551512}
 --- !u!114 &278676780
@@ -4538,7 +4538,7 @@ GameObject:
   - component: {fileID: 282379250}
   - component: {fileID: 282379249}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonVentanaGrande
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4575,7 +4575,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: ec387976acb044c48a7f3e52bcbfd574, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1605719883}
 --- !u!114 &282379250
@@ -4698,7 +4698,7 @@ GameObject:
   - component: {fileID: 287645436}
   - component: {fileID: 287645435}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonMesa
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4735,7 +4735,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: f46db0fad8abf6b4c85b4263e32d7faa, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1568535974}
 --- !u!114 &287645436
@@ -4856,7 +4856,7 @@ GameObject:
   - component: {fileID: 294919514}
   - component: {fileID: 294919513}
   m_Layer: 5
-  m_Name: Image (56)
+  m_Name: ImageMadera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4998,166 +4998,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 300710001}
   m_CullTransparentMesh: 1
---- !u!1 &307798588
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 307798589}
-  - component: {fileID: 307798593}
-  - component: {fileID: 307798592}
-  - component: {fileID: 307798591}
-  - component: {fileID: 307798590}
-  m_Layer: 5
-  m_Name: Button
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &307798589
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 307798588}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.65712845, y: 0.65712845, z: 0.65712845}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 652696480}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 109.7, y: -103.6}
-  m_SizeDelta: {x: 200, y: 200}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &307798590
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 307798588}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
-  blockManager: {fileID: 2286201}
-  textoPrecio: {fileID: 1122089443}
---- !u!114 &307798591
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 307798588}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
-  m_Navigation:
-    m_Mode: 3
-    m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
-    m_SelectOnDown: {fileID: 0}
-    m_SelectOnLeft: {fileID: 0}
-    m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
-  m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
-    m_PressedColor: {r: 0.65882355, g: 0.65882355, b: 0.65882355, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
-    m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
-  m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
-    m_SelectedSprite: {fileID: 0}
-    m_DisabledSprite: {fileID: 0}
-  m_AnimationTriggers:
-    m_NormalTrigger: Normal
-    m_HighlightedTrigger: Highlighted
-    m_PressedTrigger: Pressed
-    m_SelectedTrigger: Selected
-    m_DisabledTrigger: Disabled
-  m_Interactable: 1
-  m_TargetGraphic: {fileID: 307798592}
-  m_OnClick:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 307798590}
-        m_TargetAssemblyTypeName: BotonBloques, Assembly-CSharp
-        m_MethodName: SeleccionarBloque
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 95366061}
-        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: ReproducirPulsarBoton
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &307798592
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 307798588}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &307798593
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 307798588}
-  m_CullTransparentMesh: 1
 --- !u!1 &313684720
 GameObject:
   m_ObjectHideFlags: 0
@@ -5170,7 +5010,7 @@ GameObject:
   - component: {fileID: 313684723}
   - component: {fileID: 313684722}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextTierraConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5383,7 +5223,7 @@ GameObject:
   - component: {fileID: 328105850}
   - component: {fileID: 328105849}
   m_Layer: 5
-  m_Name: Image (28)
+  m_Name: ImageMesa
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5462,6 +5302,7 @@ GameObject:
   - component: {fileID: 330585547}
   - component: {fileID: 330585548}
   - component: {fileID: 330585549}
+  - component: {fileID: 330585550}
   m_Layer: 0
   m_Name: Camara principal
   m_TagString: MainCamera
@@ -5698,6 +5539,103 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!82 &330585550
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: e194edd86d1a3474b9cdde7cb1d45e17, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.2
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &333170898
 GameObject:
   m_ObjectHideFlags: 0
@@ -5712,7 +5650,7 @@ GameObject:
   - component: {fileID: 333170901}
   - component: {fileID: 333170900}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueDecorativoVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5749,7 +5687,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 56ca376fcca82cd46b824598d5305f4f, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1972274926}
 --- !u!114 &333170901
@@ -5872,7 +5810,7 @@ GameObject:
   - component: {fileID: 335807791}
   - component: {fileID: 335807790}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonTierraConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5909,7 +5847,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 696054aa364d95041b6d6f2c7341e9de, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 362856604}
 --- !u!114 &335807791
@@ -6059,7 +5997,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -6174,7 +6112,7 @@ GameObject:
   - component: {fileID: 340180412}
   - component: {fileID: 340180411}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCamaAmarilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6311,7 +6249,7 @@ GameObject:
   - component: {fileID: 362856605}
   - component: {fileID: 362856604}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextTierraConHierba '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6450,7 +6388,7 @@ GameObject:
   - component: {fileID: 378435264}
   - component: {fileID: 378435263}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonGravaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6487,7 +6425,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 40be672b564e72147a493a55c4c684ba, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1275951869}
 --- !u!114 &378435264
@@ -6608,7 +6546,7 @@ GameObject:
   - component: {fileID: 389100262}
   - component: {fileID: 389100261}
   m_Layer: 5
-  m_Name: Image (71)
+  m_Name: ImageTierra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6762,7 +6700,7 @@ GameObject:
   - component: {fileID: 400120528}
   - component: {fileID: 400120527}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextCofre '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6899,7 +6837,7 @@ GameObject:
   - component: {fileID: 409609462}
   - component: {fileID: 409609461}
   m_Layer: 5
-  m_Name: Image (62)
+  m_Name: ImageVentana
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7103,7 +7041,7 @@ GameObject:
   - component: {fileID: 414304427}
   - component: {fileID: 414304426}
   m_Layer: 5
-  m_Name: Image (2)
+  m_Name: ImageBloqueDecorativoVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7182,7 +7120,7 @@ GameObject:
   - component: {fileID: 424561462}
   - component: {fileID: 424561461}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7219,7 +7157,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 0e93559670442c24a8b5db38e9f4ae7e, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 171366459}
 --- !u!114 &424561462
@@ -7340,7 +7278,7 @@ GameObject:
   - component: {fileID: 428635290}
   - component: {fileID: 428635289}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextBloqueRayadoAzul '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7477,7 +7415,7 @@ GameObject:
   - component: {fileID: 433996548}
   - component: {fileID: 433996547}
   m_Layer: 5
-  m_Name: Image (49)
+  m_Name: ImageGrava
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7554,7 +7492,7 @@ GameObject:
   - component: {fileID: 468309548}
   - component: {fileID: 468309547}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextLadrillosA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7982,7 +7920,7 @@ GameObject:
   - component: {fileID: 486453088}
   - component: {fileID: 486453087}
   m_Layer: 5
-  m_Name: Image (40)
+  m_Name: ImageBloqueRayadoAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8340,7 +8278,7 @@ GameObject:
   - component: {fileID: 501985943}
   - component: {fileID: 501985942}
   m_Layer: 5
-  m_Name: Image (26)
+  m_Name: ImageLadrillosA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8417,7 +8355,7 @@ GameObject:
   - component: {fileID: 538166440}
   - component: {fileID: 538166439}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextFloresAmarillas '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8556,7 +8494,7 @@ GameObject:
   - component: {fileID: 548075082}
   - component: {fileID: 548075081}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPiedraConOro
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8593,7 +8531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 1955ad9ac0b7dc34b9ead1bb15485b5d, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1290883449}
 --- !u!114 &548075082
@@ -8900,7 +8838,7 @@ GameObject:
   - component: {fileID: 569499403}
   - component: {fileID: 569499402}
   m_Layer: 5
-  m_Name: Image (10)
+  m_Name: ImageBloqueRayadoVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8977,7 +8915,7 @@ GameObject:
   - component: {fileID: 581469039}
   - component: {fileID: 581469038}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextBloqueRayadoAmarillo '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9102,6 +9040,82 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 581469036}
   m_CullTransparentMesh: 1
+--- !u!1 &588216848
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 588216849}
+  - component: {fileID: 588216851}
+  - component: {fileID: 588216850}
+  m_Layer: 5
+  m_Name: ImageinformacionNoDinero
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &588216849
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 588216848}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 8.852863, y: 8.852863, z: 8.852864}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2122955580}
+  m_Father: {fileID: 2142669025}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 344.7343, y: 70.90988}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &588216850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 588216848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 1695824691518747987, guid: 5ea3bbe0a72881e4db885b17b3c4400d, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &588216851
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 588216848}
+  m_CullTransparentMesh: 1
 --- !u!1 &589852367
 GameObject:
   m_ObjectHideFlags: 0
@@ -9116,7 +9130,7 @@ GameObject:
   - component: {fileID: 589852370}
   - component: {fileID: 589852369}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonTierra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9153,7 +9167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 0fdbf184214b34247aa4790fd54c6694, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 807394376}
 --- !u!114 &589852370
@@ -9276,7 +9290,7 @@ GameObject:
   - component: {fileID: 592306573}
   - component: {fileID: 592306572}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonFloresAmarillasB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9313,7 +9327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 044c15a67132a134296aba83a5d258bc, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1752145953}
 --- !u!114 &592306573
@@ -9434,7 +9448,7 @@ GameObject:
   - component: {fileID: 604685797}
   - component: {fileID: 604685796}
   m_Layer: 5
-  m_Name: Image (61)
+  m_Name: ImageTroncoConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9588,7 +9602,7 @@ GameObject:
   - component: {fileID: 613406959}
   - component: {fileID: 613406958}
   m_Layer: 5
-  m_Name: Image (48)
+  m_Name: ImageFloresAzules
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9825,7 +9839,7 @@ GameObject:
   - component: {fileID: 627185830}
   - component: {fileID: 627185829}
   m_Layer: 5
-  m_Name: Image (38)
+  m_Name: ImageBloqueDecorativoAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9902,7 +9916,7 @@ GameObject:
   - component: {fileID: 643140312}
   - component: {fileID: 643140311}
   m_Layer: 5
-  m_Name: Image (45)
+  m_Name: ImageCamaIndividualRoja
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9966,83 +9980,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 643140309}
-  m_CullTransparentMesh: 1
---- !u!1 &652696479
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 652696480}
-  - component: {fileID: 652696482}
-  - component: {fileID: 652696481}
-  m_Layer: 5
-  m_Name: Image (63)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &652696480
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652696479}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 307798589}
-  - {fileID: 1122089442}
-  m_Father: {fileID: 1704201230}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &652696481
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652696479}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: -4923978908656924631, guid: bdb66364c7e3fcf42a77007daf923cb3, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &652696482
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652696479}
   m_CullTransparentMesh: 1
 --- !u!1 &664575533
 GameObject:
@@ -10134,7 +10071,7 @@ GameObject:
   - component: {fileID: 673933438}
   - component: {fileID: 673933437}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaIndividualAmarilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10171,7 +10108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 48e4cc81067dccd4c8b1152f416e81fe, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 107374001}
 --- !u!114 &673933438
@@ -10616,7 +10553,7 @@ GameObject:
   - component: {fileID: 710051520}
   - component: {fileID: 710051519}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextHierbaConNieve '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10755,7 +10692,7 @@ GameObject:
   - component: {fileID: 713852877}
   - component: {fileID: 713852876}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueRayadoRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10792,7 +10729,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: ebd735e1cd4ed3a44838fcb4740de884, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1105897834}
 --- !u!114 &713852877
@@ -11057,7 +10994,7 @@ GameObject:
   - component: {fileID: 730135133}
   - component: {fileID: 730135132}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextBloqueColorAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11194,7 +11131,7 @@ GameObject:
   - component: {fileID: 735504792}
   - component: {fileID: 735504791}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextBloqueDecorativoAzul '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11331,7 +11268,7 @@ GameObject:
   - component: {fileID: 739266153}
   - component: {fileID: 739266152}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCamaIndividualAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11468,7 +11405,7 @@ GameObject:
   - component: {fileID: 753094065}
   - component: {fileID: 753094064}
   m_Layer: 5
-  m_Name: Image (15)
+  m_Name: ImageTroncoConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11545,7 +11482,7 @@ GameObject:
   - component: {fileID: 760996987}
   - component: {fileID: 760996986}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextPiedraOscura
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12026,7 +11963,7 @@ GameObject:
   - component: {fileID: 773276008}
   - component: {fileID: 773276007}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonVentana
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12063,7 +12000,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 31dc863df56ba614ca5668a06223051f, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1542281808}
 --- !u!114 &773276008
@@ -12186,7 +12123,7 @@ GameObject:
   - component: {fileID: 785366191}
   - component: {fileID: 785366190}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLadrillosA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12223,7 +12160,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 0b7ed4486e4475644ab078b34433cdcd, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 468309547}
 --- !u!114 &785366191
@@ -12481,7 +12418,7 @@ GameObject:
   - component: {fileID: 807394377}
   - component: {fileID: 807394376}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextTierra '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12620,7 +12557,7 @@ GameObject:
   - component: {fileID: 808477936}
   - component: {fileID: 808477935}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLadrillosB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12657,7 +12594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: c5d88dc02359a8b4fab12c5f5abb391b, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 180877972}
 --- !u!114 &808477936
@@ -12778,7 +12715,7 @@ GameObject:
   - component: {fileID: 818593178}
   - component: {fileID: 818593177}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextPiedraConDiamante '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12917,7 +12854,7 @@ GameObject:
   - component: {fileID: 831324940}
   - component: {fileID: 831324939}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonFloresAzules
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12954,7 +12891,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 5e6fe581b083582458c5f4f7a0bf8a3e, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1770282415}
 --- !u!114 &831324940
@@ -13277,7 +13214,7 @@ GameObject:
   - component: {fileID: 855546864}
   - component: {fileID: 855546863}
   m_Layer: 5
-  m_Name: Image (44)
+  m_Name: ImageCamaIndividualAmarilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13354,7 +13291,7 @@ GameObject:
   - component: {fileID: 866591384}
   - component: {fileID: 866591383}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextMadera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13626,7 +13563,7 @@ GameObject:
   - component: {fileID: 885205707}
   - component: {fileID: 885205706}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCristal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13663,7 +13600,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 3b3a804251274194786b0c423d0987ad, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 172745162}
 --- !u!114 &885205707
@@ -13786,7 +13723,7 @@ GameObject:
   - component: {fileID: 904525795}
   - component: {fileID: 904525794}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonFloresAmarillas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13823,7 +13760,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 557c62ef88c70204b94e496b1c1ad39c, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 538166439}
 --- !u!114 &904525795
@@ -14020,7 +13957,7 @@ GameObject:
   - component: {fileID: 914195614}
   - component: {fileID: 914195613}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextHierba '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14157,7 +14094,7 @@ GameObject:
   - component: {fileID: 917169368}
   - component: {fileID: 917169367}
   m_Layer: 5
-  m_Name: Image (41)
+  m_Name: ImageBloqueRayadoRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14236,7 +14173,7 @@ GameObject:
   - component: {fileID: 920527669}
   - component: {fileID: 920527668}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonHojas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14273,7 +14210,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 7b659d7d9ce56d44f8a9dfb9892a57a4, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1225083806}
 --- !u!114 &920527669
@@ -14396,7 +14333,7 @@ GameObject:
   - component: {fileID: 935607338}
   - component: {fileID: 935607337}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonArmarioPuertaIzquierda
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14433,7 +14370,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 923df0c9730f18e42a6a53b7bf411ec5, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 991840054}
 --- !u!114 &935607338
@@ -14556,7 +14493,7 @@ GameObject:
   - component: {fileID: 938668088}
   - component: {fileID: 938668087}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonMadera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14593,7 +14530,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 25dfbbbe669a5b44e92ae5c7ca60f852, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 866591383}
 --- !u!114 &938668088
@@ -14714,7 +14651,7 @@ GameObject:
   - component: {fileID: 942447424}
   - component: {fileID: 942447423}
   m_Layer: 5
-  m_Name: Image (70)
+  m_Name: ImageSilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15257,7 +15194,7 @@ GameObject:
   - component: {fileID: 954941378}
   - component: {fileID: 954941377}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonTroncoConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15294,7 +15231,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 8ba2e2e1109125e4094e4bb690826520, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 166013929}
 --- !u!114 &954941378
@@ -15492,7 +15429,7 @@ GameObject:
   - component: {fileID: 968532410}
   - component: {fileID: 968532409}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextPiedraConPlata '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15631,7 +15568,7 @@ GameObject:
   - component: {fileID: 970451793}
   - component: {fileID: 970451792}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueColorRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15668,7 +15605,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: e5469eab56e266b4fbdab9ceeff029b8, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1921367409}
 --- !u!114 &970451793
@@ -15789,7 +15726,7 @@ GameObject:
   - component: {fileID: 971519316}
   - component: {fileID: 971519315}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextLibreriaA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15926,7 +15863,7 @@ GameObject:
   - component: {fileID: 974839228}
   - component: {fileID: 974839227}
   m_Layer: 5
-  m_Name: Image (12)
+  m_Name: ImageGravaConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16005,7 +15942,7 @@ GameObject:
   - component: {fileID: 979262822}
   - component: {fileID: 979262821}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueDecorativoAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16042,7 +15979,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: f9f4774e1bef1ab49abfd7ee34ec450a, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 735504791}
 --- !u!114 &979262822
@@ -16163,7 +16100,7 @@ GameObject:
   - component: {fileID: 983387926}
   - component: {fileID: 983387925}
   m_Layer: 5
-  m_Name: Image (57)
+  m_Name: ImageMetal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16240,7 +16177,7 @@ GameObject:
   - component: {fileID: 987410267}
   - component: {fileID: 987410266}
   m_Layer: 5
-  m_Name: Image (50)
+  m_Name: ImageGravaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16317,7 +16254,7 @@ GameObject:
   - component: {fileID: 991840055}
   - component: {fileID: 991840054}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextArmarioPuertaIzquierda
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16663,7 +16600,7 @@ GameObject:
   - component: {fileID: 1035239942}
   - component: {fileID: 1035239941}
   m_Layer: 5
-  m_Name: Image (39)
+  m_Name: ImageBloqueDecorativoRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16884,7 +16821,7 @@ GameObject:
   - component: {fileID: 1073844718}
   - component: {fileID: 1073844717}
   m_Layer: 5
-  m_Name: Image (54)
+  m_Name: ImageLava
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16963,7 +16900,7 @@ GameObject:
   - component: {fileID: 1095862785}
   - component: {fileID: 1095862784}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLibreriaA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17000,7 +16937,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 6951554d5fd646c41acfd918387fb37f, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 971519315}
 --- !u!114 &1095862785
@@ -17121,7 +17058,7 @@ GameObject:
   - component: {fileID: 1105897835}
   - component: {fileID: 1105897834}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextBloqueRayadoRojo '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17260,7 +17197,7 @@ GameObject:
   - component: {fileID: 1112124514}
   - component: {fileID: 1112124513}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCofre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17297,7 +17234,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: ceab6771edad0424fb0dd7446c90e152, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 400120527}
 --- !u!114 &1112124514
@@ -17496,143 +17433,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1120697163}
   m_CullTransparentMesh: 1
---- !u!1 &1122089441
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1122089442}
-  - component: {fileID: 1122089444}
-  - component: {fileID: 1122089443}
-  m_Layer: 5
-  m_Name: 'Text '
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1122089442
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122089441}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5634978, y: 0.5634978, z: 0.5634978}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 652696480}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -25, y: -70.9}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1122089443
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122089441}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: New Text
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 44.75
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 1
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1122089444
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1122089441}
-  m_CullTransparentMesh: 1
 --- !u!1 &1123103403
 GameObject:
   m_ObjectHideFlags: 0
@@ -17647,7 +17447,7 @@ GameObject:
   - component: {fileID: 1123103406}
   - component: {fileID: 1123103405}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaAmarilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17684,7 +17484,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 0939bc71ba0cc594e8ffb7bb150aab5b, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 340180411}
 --- !u!114 &1123103406
@@ -17805,7 +17605,7 @@ GameObject:
   - component: {fileID: 1125376190}
   - component: {fileID: 1125376189}
   m_Layer: 5
-  m_Name: Image (29)
+  m_Name: ImagePiedraConPlata
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17882,7 +17682,7 @@ GameObject:
   - component: {fileID: 1128618912}
   - component: {fileID: 1128618911}
   m_Layer: 5
-  m_Name: Image (20)
+  m_Name: ImageBloqueRayadoAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18218,7 +18018,7 @@ GameObject:
   - component: {fileID: 1154068893}
   - component: {fileID: 1154068892}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCamaVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18355,7 +18155,7 @@ GameObject:
   - component: {fileID: 1154218778}
   - component: {fileID: 1154218777}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCamaRoja
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18494,7 +18294,7 @@ GameObject:
   - component: {fileID: 1165056032}
   - component: {fileID: 1165056031}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPiedra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18531,7 +18331,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 9a3ea9a25da3aa143aa8c16321ddedc3, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 90362167}
 --- !u!114 &1165056032
@@ -18654,7 +18454,7 @@ GameObject:
   - component: {fileID: 1165827128}
   - component: {fileID: 1165827127}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonTroncoConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18691,7 +18491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 404102206f0e9494a8136ab24d974566, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1709685119}
 --- !u!114 &1165827128
@@ -19024,7 +18824,7 @@ GameObject:
   - component: {fileID: 1174779251}
   - component: {fileID: 1174779250}
   m_Layer: 5
-  m_Name: Image (13)
+  m_Name: ImageLamparaDePie
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19238,7 +19038,7 @@ GameObject:
   - component: {fileID: 1192690225}
   - component: {fileID: 1192690224}
   m_Layer: 5
-  m_Name: Image (9)
+  m_Name: ImageBloqueColorVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19315,7 +19115,7 @@ GameObject:
   - component: {fileID: 1204472462}
   - component: {fileID: 1204472461}
   m_Layer: 5
-  m_Name: Image (31)
+  m_Name: ImageVentanaGrande
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19392,7 +19192,7 @@ GameObject:
   - component: {fileID: 1225083807}
   - component: {fileID: 1225083806}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextHojas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19531,7 +19331,7 @@ GameObject:
   - component: {fileID: 1239966147}
   - component: {fileID: 1239966146}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonHierbaConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19568,7 +19368,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: d0db33962a911474b8bf587c3c01b73a, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 710051519}
 --- !u!114 &1239966147
@@ -19903,7 +19703,7 @@ GameObject:
   - component: {fileID: 1254493581}
   - component: {fileID: 1254493580}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonTierraConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19940,7 +19740,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 671fc893bdbb1d44e9ff48bf7e7a4236, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 313684722}
 --- !u!114 &1254493581
@@ -20063,7 +19863,7 @@ GameObject:
   - component: {fileID: 1256925767}
   - component: {fileID: 1256925766}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonSilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20100,7 +19900,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 803b517a78096254f95d49e99d033e9e, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1855626544}
 --- !u!114 &1256925767
@@ -20223,7 +20023,7 @@ GameObject:
   - component: {fileID: 1269889759}
   - component: {fileID: 1269889758}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPiedraConPlata
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20260,7 +20060,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 96c0d3ce14ec9f54ea5d28fc8de3589f, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 968532409}
 --- !u!114 &1269889759
@@ -20381,7 +20181,7 @@ GameObject:
   - component: {fileID: 1270287183}
   - component: {fileID: 1270287182}
   m_Layer: 5
-  m_Name: Image (67)
+  m_Name: ImagePiedraConCobre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20446,82 +20246,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1270287180}
   m_CullTransparentMesh: 1
---- !u!1 &1272017337
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1272017338}
-  - component: {fileID: 1272017340}
-  - component: {fileID: 1272017339}
-  m_Layer: 5
-  m_Name: ImagenoDinero
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1272017338
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1272017337}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 11.315681, y: 5.9543004, z: 3.5284743}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 2054924781}
-  m_Father: {fileID: 2142669025}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 7, y: 78}
-  m_SizeDelta: {x: 150, y: 25.049988}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1272017339
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1272017337}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: -7566874409806588077, guid: fddf735c2c08b204bb549cafbefdf170, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 1
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1272017340
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1272017337}
-  m_CullTransparentMesh: 1
 --- !u!1 &1272187700
 GameObject:
   m_ObjectHideFlags: 0
@@ -20534,7 +20258,7 @@ GameObject:
   - component: {fileID: 1272187703}
   - component: {fileID: 1272187702}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextBloqueRayadoVerde '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20671,7 +20395,7 @@ GameObject:
   - component: {fileID: 1275951870}
   - component: {fileID: 1275951869}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextGravaConNieve '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20884,7 +20608,7 @@ GameObject:
   - component: {fileID: 1290883450}
   - component: {fileID: 1290883449}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextPiedraConOro '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21107,7 +20831,7 @@ GameObject:
   - component: {fileID: 1300748152}
   - component: {fileID: 1300748151}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaRoja
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21144,7 +20868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 32e7f179eadd71645a06279ef3a3238d, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1154218777}
 --- !u!114 &1300748152
@@ -21265,7 +20989,7 @@ GameObject:
   - component: {fileID: 1301719803}
   - component: {fileID: 1301719802}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextLibreriaB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21402,7 +21126,7 @@ GameObject:
   - component: {fileID: 1307943370}
   - component: {fileID: 1307943369}
   m_Layer: 5
-  m_Name: Image (42)
+  m_Name: ImageCamaAmarilla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21584,7 +21308,7 @@ GameObject:
   - component: {fileID: 1315933514}
   - component: {fileID: 1315933513}
   m_Layer: 5
-  m_Name: Image (23)
+  m_Name: ImageCristal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21663,7 +21387,7 @@ GameObject:
   - component: {fileID: 1350195827}
   - component: {fileID: 1350195826}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonMesaDeNoche
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21700,7 +21424,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 916b59458b992094d9287f4946871a1f, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1857311768}
 --- !u!114 &1350195827
@@ -21823,7 +21547,7 @@ GameObject:
   - component: {fileID: 1365348834}
   - component: {fileID: 1365348833}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonMetal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21860,7 +21584,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 5dfd663fb77cf3a4eb0dcce556c27718, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1831500629}
 --- !u!114 &1365348834
@@ -21981,7 +21705,7 @@ GameObject:
   - component: {fileID: 1370647434}
   - component: {fileID: 1370647433}
   m_Layer: 5
-  m_Name: Image (18)
+  m_Name: ImageBloqueColorAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22517,7 +22241,7 @@ GameObject:
   - component: {fileID: 1395825222}
   - component: {fileID: 1395825221}
   m_Layer: 5
-  m_Name: Image (64)
+  m_Name: ImageMagma
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22623,7 +22347,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -22723,8 +22447,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 98.526, y: -221.99994}
-  m_SizeDelta: {x: 32.835, y: 30}
+  m_AnchoredPosition: {x: 102.408, y: -226.528}
+  m_SizeDelta: {x: 55.259, y: 41.212}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1437821819
 GameObject:
@@ -22740,7 +22464,7 @@ GameObject:
   - component: {fileID: 1437821822}
   - component: {fileID: 1437821821}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueColorVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22777,7 +22501,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 43cb4b1f0b5ba57429bf6c85e377cde1, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1830080930}
 --- !u!114 &1437821822
@@ -22898,7 +22622,7 @@ GameObject:
   - component: {fileID: 1440028112}
   - component: {fileID: 1440028111}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextGrava
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23035,7 +22759,7 @@ GameObject:
   - component: {fileID: 1446009274}
   - component: {fileID: 1446009273}
   m_Layer: 5
-  m_Name: Image (66)
+  m_Name: ImageNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23112,7 +22836,7 @@ GameObject:
   - component: {fileID: 1454599591}
   - component: {fileID: 1454599590}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextLibreriaC '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23575,7 +23299,7 @@ GameObject:
   - component: {fileID: 1471768488}
   - component: {fileID: 1471768487}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueColorAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23612,7 +23336,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: ff8f012132a024546bbade9193635d37, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 134794512}
 --- !u!114 &1471768488
@@ -23733,7 +23457,7 @@ GameObject:
   - component: {fileID: 1485915871}
   - component: {fileID: 1485915870}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextPuerta '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23870,7 +23594,7 @@ GameObject:
   - component: {fileID: 1488690500}
   - component: {fileID: 1488690499}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextMagma '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24009,7 +23733,7 @@ GameObject:
   - component: {fileID: 1492808549}
   - component: {fileID: 1492808548}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueRayadoAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24046,7 +23770,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 8df29571a15ea3f44a1dd30bdee78c26, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 581469038}
 --- !u!114 &1492808549
@@ -24347,7 +24071,7 @@ GameObject:
   - component: {fileID: 1514392088}
   - component: {fileID: 1514392087}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonHorno
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24384,7 +24108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 57819a0f9e66fd845a25a997a3884d95, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 265162077}
 --- !u!114 &1514392088
@@ -24638,7 +24362,7 @@ GameObject:
   - component: {fileID: 1539998973}
   - component: {fileID: 1539998972}
   m_Layer: 5
-  m_Name: Image (69)
+  m_Name: ImagePiedraOscura
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24715,7 +24439,7 @@ GameObject:
   - component: {fileID: 1542281809}
   - component: {fileID: 1542281808}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextVentana '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24854,7 +24578,7 @@ GameObject:
   - component: {fileID: 1551074818}
   - component: {fileID: 1551074817}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLamparaDePie
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24891,7 +24615,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 858495a756f9d4b4fa64727d2dbf5d48, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1771731703}
 --- !u!114 &1551074818
@@ -25014,7 +24738,7 @@ GameObject:
   - component: {fileID: 1552572016}
   - component: {fileID: 1552572015}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonLibreriaC
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25051,7 +24775,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: ddc23c83b3d359b489b52e7770028ca3, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1454599590}
 --- !u!114 &1552572016
@@ -25172,7 +24896,7 @@ GameObject:
   - component: {fileID: 1564927675}
   - component: {fileID: 1564927674}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextCamaIndividualVerde '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25309,7 +25033,7 @@ GameObject:
   - component: {fileID: 1568535975}
   - component: {fileID: 1568535974}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextMesa '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25700,7 +25424,7 @@ GameObject:
   - component: {fileID: 1588551513}
   - component: {fileID: 1588551512}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextSofa
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26017,7 +25741,7 @@ GameObject:
   - component: {fileID: 1605719884}
   - component: {fileID: 1605719883}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextVentanaGrande '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26156,7 +25880,7 @@ GameObject:
   - component: {fileID: 1606706021}
   - component: {fileID: 1606706020}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonGravaConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26193,7 +25917,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: f5bfd1b90db42ab459cccd3c250fa5cd, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 2017002558}
 --- !u!114 &1606706021
@@ -26314,7 +26038,7 @@ GameObject:
   - component: {fileID: 1611062521}
   - component: {fileID: 1611062520}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCamaAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26894,7 +26618,7 @@ GameObject:
   - component: {fileID: 1649988368}
   - component: {fileID: 1649988367}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPuerta
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26931,7 +26655,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 91e6eb499f33c0c46aa01d6eaeec62b1, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1485915870}
 --- !u!114 &1649988368
@@ -27217,7 +26941,6 @@ RectTransform:
   - {fileID: 753094063}
   - {fileID: 409609460}
   - {fileID: 1204472460}
-  - {fileID: 652696480}
   m_Father: {fileID: 1120697164}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -27277,7 +27000,7 @@ GameObject:
   - component: {fileID: 1705652892}
   - component: {fileID: 1705652891}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueColorAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27314,7 +27037,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 60cadc8502ed51342bbe7a6cb74c1fda, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 730135132}
 --- !u!114 &1705652892
@@ -27435,7 +27158,7 @@ GameObject:
   - component: {fileID: 1709685120}
   - component: {fileID: 1709685119}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextTroncoConHierba '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27574,7 +27297,7 @@ GameObject:
   - component: {fileID: 1711137714}
   - component: {fileID: 1711137713}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonGrava
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27611,7 +27334,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 7889e8ece3d68254e8b0f18f3a2a2e71, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1440028111}
 --- !u!114 &1711137714
@@ -27780,7 +27503,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -28013,7 +27736,7 @@ GameObject:
   - component: {fileID: 1744251990}
   - component: {fileID: 1744251989}
   m_Layer: 5
-  m_Name: Image (30)
+  m_Name: ImageTierraConNieve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28090,7 +27813,7 @@ GameObject:
   - component: {fileID: 1752145954}
   - component: {fileID: 1752145953}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextFloresAmarillasB '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28227,7 +27950,7 @@ GameObject:
   - component: {fileID: 1755583327}
   - component: {fileID: 1755583326}
   m_Layer: 5
-  m_Name: Image (19)
+  m_Name: ImageBloqueDecorativoAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28380,7 +28103,7 @@ GameObject:
   - component: {fileID: 1761093970}
   - component: {fileID: 1761093969}
   m_Layer: 5
-  m_Name: Image (27)
+  m_Name: ImageLibreriaA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28457,7 +28180,7 @@ GameObject:
   - component: {fileID: 1761950417}
   - component: {fileID: 1761950416}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextPiedraConCobre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28594,7 +28317,7 @@ GameObject:
   - component: {fileID: 1770282416}
   - component: {fileID: 1770282415}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextFloresAzules '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28731,7 +28454,7 @@ GameObject:
   - component: {fileID: 1771731704}
   - component: {fileID: 1771731703}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextLamparaDePie
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28870,7 +28593,7 @@ GameObject:
   - component: {fileID: 1784251178}
   - component: {fileID: 1784251177}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonMagma
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28907,7 +28630,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 2ec60d158f8fe6d46b7d71117b799aa6, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1488690499}
 --- !u!114 &1784251178
@@ -29030,7 +28753,7 @@ GameObject:
   - component: {fileID: 1784601733}
   - component: {fileID: 1784601732}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueRayadoVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29067,7 +28790,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: c5014a2b713f02343b44f1ddc266cd57, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1272187702}
 --- !u!114 &1784601733
@@ -29188,7 +28911,7 @@ GameObject:
   - component: {fileID: 1794730322}
   - component: {fileID: 1794730321}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextCamaIndividualRoja
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29377,7 +29100,7 @@ GameObject:
   - component: {fileID: 1811979927}
   - component: {fileID: 1811979926}
   m_Layer: 5
-  m_Name: Image (68)
+  m_Name: ImagePiedraConOro
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29483,7 +29206,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -29583,8 +29306,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 98.5261, y: -221.99994}
-  m_SizeDelta: {x: 32.835, y: 30}
+  m_AnchoredPosition: {x: 102.408, y: -226.528}
+  m_SizeDelta: {x: 55.259, y: 41.212}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1830080928
 GameObject:
@@ -29598,7 +29321,7 @@ GameObject:
   - component: {fileID: 1830080931}
   - component: {fileID: 1830080930}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextBloqueColorVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29737,7 +29460,7 @@ GameObject:
   - component: {fileID: 1830810921}
   - component: {fileID: 1830810920}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueDecorativoAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29774,7 +29497,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: cc53ac7ce634626409ea16cc7a1c384e, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1897472211}
 --- !u!114 &1830810921
@@ -29895,7 +29618,7 @@ GameObject:
   - component: {fileID: 1831500630}
   - component: {fileID: 1831500629}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextMetal '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30245,7 +29968,7 @@ GameObject:
   - component: {fileID: 1855626545}
   - component: {fileID: 1855626544}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextSilla '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30382,7 +30105,7 @@ GameObject:
   - component: {fileID: 1857311769}
   - component: {fileID: 1857311768}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextMesaDeNoche '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30519,7 +30242,7 @@ GameObject:
   - component: {fileID: 1859448958}
   - component: {fileID: 1859448957}
   m_Layer: 5
-  m_Name: Image (60)
+  m_Name: ImageTierraConHierba
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30851,7 +30574,7 @@ GameObject:
   - component: {fileID: 1878088631}
   - component: {fileID: 1878088630}
   m_Layer: 5
-  m_Name: Image (46)
+  m_Name: ImageCofre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30928,7 +30651,7 @@ GameObject:
   - component: {fileID: 1881284582}
   - component: {fileID: 1881284581}
   m_Layer: 5
-  m_Name: Image (7)
+  m_Name: ImageSofa
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31005,7 +30728,7 @@ GameObject:
   - component: {fileID: 1881953132}
   - component: {fileID: 1881953131}
   m_Layer: 5
-  m_Name: Image (53)
+  m_Name: ImageLadrillosB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31084,7 +30807,7 @@ GameObject:
   - component: {fileID: 1894009240}
   - component: {fileID: 1894009239}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonBloqueDecorativoRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31121,7 +30844,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 545fc9893ee0ea7478c02c2621e190dc, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1910245542}
 --- !u!114 &1894009240
@@ -31242,7 +30965,7 @@ GameObject:
   - component: {fileID: 1897472212}
   - component: {fileID: 1897472211}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextBloqueDecorativoAmarillo '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31381,7 +31104,7 @@ GameObject:
   - component: {fileID: 1899491252}
   - component: {fileID: 1899491251}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31418,7 +31141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 9d1055857effb5b4ea866a02a901b734, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1154068892}
 --- !u!114 &1899491252
@@ -31539,7 +31262,7 @@ GameObject:
   - component: {fileID: 1910245543}
   - component: {fileID: 1910245542}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextBloqueDecorativoRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31676,7 +31399,7 @@ GameObject:
   - component: {fileID: 1911716875}
   - component: {fileID: 1911716874}
   m_Layer: 5
-  m_Name: Image (59)
+  m_Name: ImagePuerta
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31753,7 +31476,7 @@ GameObject:
   - component: {fileID: 1913210017}
   - component: {fileID: 1913210016}
   m_Layer: 5
-  m_Name: Image (6)
+  m_Name: ImageHojas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31830,7 +31553,7 @@ GameObject:
   - component: {fileID: 1921367410}
   - component: {fileID: 1921367409}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextBloqueColorRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32127,7 +31850,7 @@ GameObject:
   - component: {fileID: 1972274927}
   - component: {fileID: 1972274926}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: TextBloqueDecorativoVerde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32264,7 +31987,7 @@ GameObject:
   - component: {fileID: 1975890585}
   - component: {fileID: 1975890584}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextFloresRojas '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32401,7 +32124,7 @@ GameObject:
   - component: {fileID: 1978144410}
   - component: {fileID: 1978144409}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextLava '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32540,7 +32263,7 @@ GameObject:
   - component: {fileID: 1987459091}
   - component: {fileID: 1987459090}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPiedraConDiamante
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32577,7 +32300,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: db516309d1976b2408dfd91501757e31, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 818593177}
 --- !u!114 &1987459091
@@ -32914,7 +32637,7 @@ GameObject:
   - component: {fileID: 2003941311}
   - component: {fileID: 2003941310}
   m_Layer: 5
-  m_Name: Image (37)
+  m_Name: ImageBloqueColorRojo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32991,7 +32714,7 @@ GameObject:
   - component: {fileID: 2017002559}
   - component: {fileID: 2017002558}
   m_Layer: 5
-  m_Name: 'Text '
+  m_Name: 'TextGravaConHierba '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -33385,7 +33108,7 @@ GameObject:
   - component: {fileID: 2033378761}
   - component: {fileID: 2033378760}
   m_Layer: 5
-  m_Name: Image (36)
+  m_Name: ImageBloqueColorAmarillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -33498,7 +33221,7 @@ GameObject:
   - component: {fileID: 2036601193}
   - component: {fileID: 2036601192}
   m_Layer: 5
-  m_Name: Image (47)
+  m_Name: ImageFloresAmarillas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -33575,7 +33298,7 @@ GameObject:
   - component: {fileID: 2041073966}
   - component: {fileID: 2041073965}
   m_Layer: 5
-  m_Name: Image (14)
+  m_Name: ImagePiedra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -33904,184 +33627,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2051854937}
   m_CullTransparentMesh: 1
---- !u!1 &2054924780
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2054924781}
-  - component: {fileID: 2054924784}
-  - component: {fileID: 2054924783}
-  - component: {fileID: 2054924782}
-  m_Layer: 5
-  m_Name: TextNoDinero
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &2054924781
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2054924780}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.18702602, y: 0.35542825, z: 0.5997852}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1272017338}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -0.6186145, y: -15.044312}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2054924782
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2054924780}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Components.LocalizeStringEvent
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:effc17fdbd03f8c41b75cdb807798a08
-    m_TableEntryReference:
-      m_KeyId: 80443691008
-      m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2054924783}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
---- !u!114 &2054924783
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2054924780}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: New Text
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 44.75
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 1
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: -270.07968, y: 0, z: -271.67758, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &2054924784
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2054924780}
-  m_CullTransparentMesh: 1
 --- !u!1 &2055285665
 GameObject:
   m_ObjectHideFlags: 0
@@ -34094,7 +33639,7 @@ GameObject:
   - component: {fileID: 2055285668}
   - component: {fileID: 2055285667}
   m_Layer: 5
-  m_Name: Image (1)
+  m_Name: ImageFloresAmarillasB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34173,7 +33718,7 @@ GameObject:
   - component: {fileID: 2064548005}
   - component: {fileID: 2064548004}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonCamaAzul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34210,7 +33755,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 52cfe8027d19fd94a9fae6f2606e646d, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 1611062520}
 --- !u!114 &2064548005
@@ -34331,7 +33876,7 @@ GameObject:
   - component: {fileID: 2094624404}
   - component: {fileID: 2094624403}
   m_Layer: 5
-  m_Name: Image (3)
+  m_Name: ImageLibreriaC
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34615,7 +34160,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -34715,8 +34260,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 98.526, y: -221.99994}
-  m_SizeDelta: {x: 32.835, y: 30}
+  m_AnchoredPosition: {x: 102.408, y: -226.528}
+  m_SizeDelta: {x: 55.259, y: 41.212}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2121528389
 GameObject:
@@ -34822,6 +34367,184 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &2122955579
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2122955580}
+  - component: {fileID: 2122955583}
+  - component: {fileID: 2122955582}
+  - component: {fileID: 2122955581}
+  m_Layer: 5
+  m_Name: TextInformacionNoDinero
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2122955580
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2122955579}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.29289997, y: 0.29289997, z: 0.29289997}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 588216849}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 1.2}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2122955581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2122955579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Components.LocalizeStringEvent
+  m_StringReference:
+    m_TableReference:
+      m_TableCollectionName: GUID:effc17fdbd03f8c41b75cdb807798a08
+    m_TableEntryReference:
+      m_KeyId: 80443691008
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  m_FormatArguments: []
+  m_UpdateString:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2122955582}
+        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+        m_MethodName: set_text
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &2122955582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2122955579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: New Text
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 16
+  m_fontSizeBase: 16
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 1
+  m_fontSizeMax: 16
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 24.779976, y: -99.33457, z: 19.433685, w: -102.61304}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2122955583
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2122955579}
+  m_CullTransparentMesh: 1
 --- !u!1 &2133782697
 GameObject:
   m_ObjectHideFlags: 0
@@ -34836,7 +34559,7 @@ GameObject:
   - component: {fileID: 2133782700}
   - component: {fileID: 2133782699}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonPiedraOscura
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34873,7 +34596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3eeb36c6fcbf4c479ccf27447ae5613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotonBloques
-  datosBloque: {fileID: 0}
+  datosBloque: {fileID: 11400000, guid: 4d2b11374b2e3c54eac973a624546b8c, type: 2}
   blockManager: {fileID: 2286201}
   textoPrecio: {fileID: 760996986}
 --- !u!114 &2133782700
@@ -35077,7 +34800,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1145309836}
-  - {fileID: 1272017338}
+  - {fileID: 588216849}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

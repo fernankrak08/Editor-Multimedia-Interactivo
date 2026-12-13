@@ -27,8 +27,8 @@ public class EstadoRotar : IEstadoEditor
         canvas.SetActive(true);
         rotarManager.enabled = true;
 
-        imagenInformacion.SetActive(false);
-        informacionActiva = false;
+        imagenInformacion.SetActive(true);
+        informacionActiva = true;
 
         botonInformacion.onClick.AddListener(AlternarInformacion);
     }

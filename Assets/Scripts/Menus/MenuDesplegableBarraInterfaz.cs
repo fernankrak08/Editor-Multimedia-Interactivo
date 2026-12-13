@@ -18,10 +18,10 @@ public class MenuDesplegableBarraInterfaz : MonoBehaviour
     void Start()
     {
         abierto = false;
-        informacionActiva = false;
+        informacionActiva = true;
 
         flecha.sprite = arriba;
-        imagenInformacion.SetActive(false);
+        imagenInformacion.SetActive(true);
 
         barra.anchoredPosition = new Vector2(
             barra.anchoredPosition.x,

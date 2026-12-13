@@ -19,7 +19,8 @@ MonoBehaviour:
     m_Items: []
   m_TableData:
   - m_Id: 80443691008
-    m_Localized: No tienes suficiente dinero para colocar este bloque.
+    m_Localized: "No tienes suficiente dinero para colocar este bloque.\nPulsa ESC
+      para volver al men\xFA."
     m_Metadata:
       m_Items: []
   references:

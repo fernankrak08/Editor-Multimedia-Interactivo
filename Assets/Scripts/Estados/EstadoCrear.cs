@@ -24,8 +24,8 @@ public class EstadoCrear : IEstadoEditor
         CanvasInterfaz.SetActive(false);
         CanvasCrear.SetActive(true);
 
-        imagenInformacion.SetActive(false);
-        informacionActiva = false;
+        imagenInformacion.SetActive(true);
+        informacionActiva = true;
 
         botonInformacion.onClick.AddListener(AlternarInformacion);
     }

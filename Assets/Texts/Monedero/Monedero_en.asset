@@ -19,7 +19,10 @@ MonoBehaviour:
     m_Items: []
   m_TableData:
   - m_Id: 80443691008
-    m_Localized: You don't have enough money to place this block.
+    m_Localized: 'You don''t have enough money to place this block.
+
+      Press
+      ESC to return to the menu.'
     m_Metadata:
       m_Items: []
   references:
