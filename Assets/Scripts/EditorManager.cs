@@ -7,6 +7,7 @@ public class EditorManager : MonoBehaviour
     [SerializeField] GameObject CanvasMover;
     [SerializeField] GameObject CanvasRotar;
     [SerializeField] GameObject CanvasEliminar;
+    [SerializeField] GameObject CanvasPersonalizar;
 
     [SerializeField] GameObject ImageInformacionCrear;
     [SerializeField] GameObject ButtonInformacionCrear;
@@ -23,6 +24,7 @@ public class EditorManager : MonoBehaviour
     [SerializeField] MovimientoManager movimientoManager;
     [SerializeField] RotarManager rotarManager;
     [SerializeField] DestruccionManager destruccionManager;
+    [SerializeField] PersonalizarManager personalizarManager;
 
     IEstadoEditor estadoActual;
 
@@ -33,10 +35,12 @@ public class EditorManager : MonoBehaviour
         CanvasMover.SetActive(false);
         CanvasRotar.SetActive(false);
         CanvasEliminar.SetActive(false);
+        CanvasPersonalizar.SetActive(false);
 
         movimientoManager.enabled = false;
         rotarManager.enabled = false;
         destruccionManager.enabled = false;
+        personalizarManager.enabled = false;
     }
 
     void Update()
@@ -103,6 +107,15 @@ public class EditorManager : MonoBehaviour
             destruccionManager,
             ImageInformacionEliminar,
             ButtonInformacionEliminar
+        ));
+    }
+
+    public void BotonPersonalizar()
+    {
+        CambiarEstado(new EstadoPersonalizar(
+            CanvasInterfaz,
+            CanvasPersonalizar,
+            personalizarManager
         ));
     }
 

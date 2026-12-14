@@ -31,6 +31,10 @@ MonoBehaviour:
     m_Key: _Eliminar
     m_Metadata:
       m_Items: []
+  - m_Id: 2773404309512192
+    m_Key: _Personalizar
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

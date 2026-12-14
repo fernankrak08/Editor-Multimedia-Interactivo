@@ -34,6 +34,10 @@ MonoBehaviour:
     m_Localized: Delete
     m_Metadata:
       m_Items: []
+  - m_Id: 2773404309512192
+    m_Localized: Personalization
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
